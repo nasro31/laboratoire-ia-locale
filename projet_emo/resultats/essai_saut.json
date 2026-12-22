@@ -1,0 +1,86 @@
+{
+ "mode": "saut",
+ "texte": " Paris. Paris is the largest city in",
+ "invite_s": 5.749046087265015,
+ "median_jeton_s": 1.90348482131958,
+ "etapes": [
+  {
+   "jetons_lus": 5,
+   "s": 5.749046087265015,
+   "appels": 385,
+   "ssd": 2.3303728103637695
+  },
+  {
+   "jetons_lus": 1,
+   "s": 1.9392895698547363,
+   "appels": 128,
+   "ssd": 0.07482147216796875
+  },
+  {
+   "jetons_lus": 1,
+   "s": 2.3346760272979736,
+   "appels": 128,
+   "ssd": 0.5933914184570312
+  },
+  {
+   "jetons_lus": 1,
+   "s": 1.90348482131958,
+   "appels": 128,
+   "ssd": 0.04859161376953125
+  },
+  {
+   "jetons_lus": 1,
+   "s": 1.8899004459381104,
+   "appels": 128,
+   "ssd": 0.07434463500976562
+  },
+  {
+   "jetons_lus": 1,
+   "s": 1.9267995357513428,
+   "appels": 128,
+   "ssd": 0.13595962524414062
+  },
+  {
+   "jetons_lus": 1,
+   "s": 1.9010989665985107,
+   "appels": 128,
+   "ssd": 0.08696365356445312
+  },
+  {
+   "jetons_lus": 1,
+   "s": 1.8031532764434814,
+   "appels": 128,
+   "ssd": 0.01171875
+  }
+ ],
+ "places": {
+  "0": [
+   "embed_tokens",
+   "norm",
+   "rotary_emb",
+   "layers.0",
+   "layers.1",
+   "layers.2"
+  ],
+  "disk": [
+   "layers.3",
+   "layers.4",
+   "layers.5",
+   "layers.6",
+   "layers.7",
+   "layers.8",
+   "layers.9",
+   "layers.10",
+   "layers.11",
+   "layers.12",
+   "layers.13",
+   "layers.14",
+   "layers.15",
+   "lm_head"
+  ]
+ },
+ "vram_pic": 5.370659828186035,
+ "rss_pic": 2.5802459716796875,
+ "ram_libre_min": 15.206645965576172,
+ "reservable_min": 3.105113983154297
+}

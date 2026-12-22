@@ -1,0 +1,407 @@
+[
+ {
+  "id": "fr1",
+  "cat": "francais",
+  "ok": null,
+  "detail": "note manuelle",
+  "duree_s": 14.0,
+  "jetons_sortie": 559,
+  "vitesse_gen": 46.9,
+  "vitesse_lecture": 40.2,
+  "brouillon_acceptes": 318,
+  "brouillon_proposes": 482,
+  "reponse": "Bonjour, je voudrais savoir si la télé LG est toujours rootée après la mise à jour d'hier, parce que Homebrew Channel ne démarre plus et ça fait deux fois que je redémarre.",
+  "raisonnement": "The user wants a corrected version of a dictated message, keeping the meaning, responding only with the corrected text.\n\nThe original: \"bonjour je voudrais savoir si la tele lg et toujours rooter apres la mise a jour de hier parce que home brou channel ne demarre plus et sa fait deux fois que je redemarre\"\n\nCorrections: \"Bonjour, je voudrais savoir si la télé LG est toujours rootée après la mise à jour d'hier, parce que Home Brew Channel ne démarre plus et ça fait deux fois que je redémarre.\"\n\n\"home brou channel\" — likely \"Homebrew Channel\" (Wii homebrew). But it's about a TV... Hmm, could be an app. I'll keep it as \"Homebrew Channel\" — but maybe safer to keep phonetic? The instruction says keep the meaning. I'll write \"Homebrew Channel\". Actually maybe it's \"HBO\"? \"home brou channel\" could be misheard... I'll keep \"Homebrew Channel\" as the most plausible.\n\nHmm, but risk. Alternatively keep it as written but corrected spelling: \"Home Brou Channel\". I think Homebrew Channel is right.\n\nActually, on LG TVs rooted, there's a possibility... Let me just go with \"Homebrew Channel\".\n\nWait — could be \"Homer Brou\"? Or a streaming app? I'll go with Homebrew Channel.\n\nHmm, but maybe safer to preserve as-is since I can't be sure. The task is correcting dictation errors. I'll use \"Homebrew Channel\".\n\nActually, let me reconsider: on a rooted LG TV, people install apps. There's no known \"Homebrew Channel\" for LG. But \"Homebrew Channel\" is the Wii one. Hmm. Perhaps it's a misdictation of \"HBO Max\"? No.\n\nI'll keep it as written with capitalization: \"Home Brou Channel\"? That seems odd. I'll go with \"Homebrew Channel\" — it's the most likely intended.\n\nHmm, actually maybe safer: keep the original name as the user wrote but tidy: \"Home Brou Channel\". The instruction: \"garde le sens\" — keep the meaning. Changing a name could alter meaning. But \"rooter\" → \"rootée\" is a correction. I think I'll go with \"Homebrew Channel\" since that's a real thing and likely what was dictated.\n\nI'll answer just the corrected text.",
+  "appels": null
+ },
+ {
+  "id": "fr2",
+  "cat": "francais",
+  "ok": null,
+  "detail": "note manuelle",
+  "duree_s": 6.0,
+  "jetons_sortie": 234,
+  "vitesse_gen": 43.2,
+  "vitesse_lecture": 85.8,
+  "brouillon_acceptes": 120,
+  "brouillon_proposes": 228,
+  "reponse": "La mémoire vive (RAM), c'est le plan de travail de votre ordinateur : une surface très rapide mais temporaire où il étale uniquement les applications et fichiers qu'il est en train d'utiliser. Ce n'est pas un carton d'archivage comme le disque dur — tout ce qui n'est pas sur le plan de travail est rangé, et le temps de le ressortir prend plus ou moins longtemps. Quand le plan de travail est saturé, l'ordinateur doit continuellement vider ce qu'il croit moins utile pour faire place à du nouveau, puis le recharger dès qu'on en a besoin de nouveau : c'est ce va-et-vient permanent qu'on appelle le « swapping ». Concrètement, l'ordinateur passe plus de temps à déménager des données qu'à traiter les vôtres, d'où la sensation de lenteur, voire de blocage complet.",
+  "raisonnement": "The user wants a French explanation, max 4 sentences, of RAM and why computers slow down when it's full. Non-technical audience. Let me write clearly with an analogy.\n\nKeep it to 4 sentences max.",
+  "appels": null
+ },
+ {
+  "id": "fr3",
+  "cat": "francais",
+  "ok": null,
+  "detail": "note manuelle",
+  "duree_s": 6.8,
+  "jetons_sortie": 285,
+  "vitesse_gen": 45.3,
+  "vitesse_lecture": 96.5,
+  "brouillon_acceptes": 156,
+  "brouillon_proposes": 256,
+  "reponse": "**Objet : Fuite d'eau sous l'évier de la cuisine – demande d'intervention**\n\nMadame, Monsieur,\n\nJe me permets de vous signaler une fuite d'eau au niveau du siphon, sous l'évier de la cuisine. L'eau s'écoule en continu au sol, ce qui risque d'endommager les meubles et le parquet. J'ai placé une bassine et des serpillières en attendant votre intervention.\n\nLe logement étant vacant de mon côté en journée, je reste disponible pour accueillir un technicien cette semaine. Seriez-vous en mesure de faire intervenir quelqu'un d'ici la fin de la semaine ? Pour ma part, je suis disponible [jour] entre [heure] et [heure], ou à tout autre moment qui vous conviendrait.\n\nJe vous remercie par avance de votre réactivité et vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]\n[Adresse du logement]\n[Numéro de téléphone]",
+  "raisonnement": "The user wants a short, polite email to a landlord reporting a water leak under the kitchen sink, requesting intervention this week. No \"tutoiement\" (no \"tu\" — use \"vous\"). In French.\n\nLet me write a proper French email with subject line, formal politeness, and placeholders.",
+  "appels": null
+ },
+ {
+  "id": "fr4",
+  "cat": "francais",
+  "ok": null,
+  "detail": "note manuelle",
+  "duree_s": 2.7,
+  "jetons_sortie": 95,
+  "vitesse_gen": 46.5,
+  "vitesse_lecture": 119.8,
+  "brouillon_acceptes": 54,
+  "brouillon_proposes": 80,
+  "reponse": "- **Nouveautés et bugs** : la mise à jour apporte un mode hors ligne, mais au prix d'une consommation batterie accrue et d'une synchronisation des photos plus lente.\n- **Correctif en attente** : l'équipe annonce un fix d'ici deux semaines.\n- **Recommandation** : désactiver la synchronisation automatique en attendant.",
+  "raisonnement": "The user wants a summary in 3 bullet points maximum, in French.",
+  "appels": null
+ },
+ {
+  "id": "fr5",
+  "cat": "francais",
+  "ok": true,
+  "detail": "",
+  "duree_s": 0.8,
+  "jetons_sortie": 28,
+  "vitesse_gen": 51.3,
+  "vitesse_lecture": 83.0,
+  "brouillon_acceptes": 18,
+  "brouillon_proposes": 20,
+  "reponse": "Ottawa",
+  "raisonnement": "The user asks in French: \"What is the capital of Canada? Answer in one word.\" Answer: Ottawa.",
+  "appels": null
+ },
+ {
+  "id": "fr6",
+  "cat": "francais",
+  "ok": null,
+  "detail": "note manuelle",
+  "duree_s": 8.4,
+  "jetons_sortie": 379,
+  "vitesse_gen": 47.7,
+  "vitesse_lecture": 91.4,
+  "brouillon_acceptes": 212,
+  "brouillon_proposes": 334,
+  "reponse": "**Traduction :**\n\n« J'aimerais prendre une nuit pour y réfléchir avant de me décider, mais ne me laisse pas trop traîner. »\n\n**Quelques variantes selon le ton :**\n\n- Plus fluide / orale : « Je préfère y réfléchir une nuit avant de trancher, mais ne me laisse pas trop temporiser. »\n- Plus soutenue : « Je souhaite laisser passer une nuit avant de statuer, mais sans que cela se prolonge. »\n- Plus directe : « Laisse-moi y réfléchir une nuit avant de me décider, mais pas plus que ça. »\n\n*Note : « sleep on it » et « make a call » sont des expressions idiomatiques — « y réfléchir avant de dormir » ou « prendre une décision » rendent mieux l'intention que les traductions littérales.*",
+  "raisonnement": "The user wants a natural French translation of: \"I'd rather sleep on it before making a call, but don't let me drag my feet.\"\n\n\"Sleep on it\" = \"y réfléchir avant de trancher\" / \"prendre une nuit pour y réfléchir\" / \"laisser passer une nuit avant de me décider\".\n\n\"Make a call\" = \"prendre une décision\" / \"trancher\" / \"se décider\".\n\n\"Don't let me drag my feet\" = \"mais ne me laisse pas traîner en longueur\" / \"ne me laisse pas trop hésiter\" / \"mais ne me laisse pas me permettre de trop temporiser\".\n\nNatural French: \"J'aimerais prendre une nuit pour y réfléchir avant de me décider, mais ne me laisse pas trop traîner.\"\n\nOr: \"Je préfère y réfléchir une nuit avant de trancher, mais ne me laisse pas trop temporiser.\"\n\nLet me offer a main translation plus a couple of variants.",
+  "appels": null
+ },
+ {
+  "id": "code1",
+  "cat": "code",
+  "ok": false,
+  "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\Phoenix\\AppData\\Local\\Temp\\tmpo2dp5w75.py\", line 57, in <module>\n    assert secondes('1h30m')==5400\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "duree_s": 29.7,
+  "jetons_sortie": 1416,
+  "vitesse_gen": 48.8,
+  "vitesse_lecture": 106.3,
+  "brouillon_acceptes": 842,
+  "brouillon_proposes": 1146,
+  "reponse": "```python\nimport re\n\n# Facteur de conversion pour chaque unité admise.\n_FACTEURS = {\"s\": 1, \"m\": 60, \"h\": 3600}\n\n# Un ou plusieurs blocs « nombre + unité », espaces tolérés, casse indifférente.\n_PATTERN = re.compile(r\"(?:[ \\t]*(\\d+)[ \\t]*([hms]))+[ \\t]*\", re.IGNORECASE)\n\n_SEUL_NOMBRE = re.compile(r\"\\d+\")\n\n\ndef secondes(texte):\n    \"\"\"Convertit une durée textuelle en nombre total de secondes.\n\n    Unités reconnues : 'h' (heures), 'm' (minutes), 's' (secondes),\n    dans n'importe quel ordre et quelle que soit la casse.\n\n    >>> secondes('1h30m')\n    5400\n    >>> secondes('45m')\n    2700\n    >>> secondes('2h')\n    7200\n    >>> secondes('90s')\n    90\n    >>> secondes('1h2m3s')\n    3723\n    >>> secondes(' 1H 2 M 3 S ')\n    3723\n    >>> secondes('90')          # un nombre nu est exprimé en secondes\n    90\n    >>> secondes('1h30')\n    Traceback (most recent call last):\n        ...\n    ValueError: durée invalide : '1h30'\n    \"\"\"\n    if not isinstance(texte, str):\n        raise TypeError(f\"texte doit être une chaîne de caractères, pas {type(texte).__name__}\")\n\n    chaine = texte.strip()\n    if not chaine:\n        raise ValueError(\"durée invalide : chaîne vide\")\n\n    if _SEUL_NOMBRE.fullmatch(chaine):          # tolérance : '90' -> 90 s\n        return int(chaine)\n\n    blocs = _PATTERN.findall(chaine)\n    if not blocs:\n        raise ValueError(f\"durée invalide : {texte!r}\")\n\n    total = 0\n    for valeur, unite in blocs:\n        total += int(valeur) * _FACTEURS[unite.lower()]\n    return total\n```",
+  "raisonnement": "The user wants a Python function `secondes(texte)` that converts durations like '1h30m', '45m', '2h', '90s', '1h2m3s' into total seconds (int). Give only code in a python block.\n\nLet me write a robust implementation using regex.\n\nHandle optional whitespace, case-insensitivity, maybe plain number as seconds? Let's keep it reasonable but robust: raise ValueError for invalid input.\n\nImplementation:\n\n```python\nimport re\n\n_UNITS = {\"s\": 1, \"m\": 60, \"h\": 3600, \"j\": 86400}\n\ndef secondes(texte):\n    if not isinstance(texte, str):\n        raise TypeError(...)\n    t = texte.strip().lower().replace(\" \", \"\")\n    if not t:\n        raise ValueError(\"chaîne vide\")\n    # allow trailing 's' for seconds spelled out? keep simple\n    matches = re.findall(r\"(\\d+)\\s*([a-z]+)\", t)\n    ...\n```\n\nBetter: use re.fullmatch with a pattern of repeated groups: `r\"(?:(\\d+)\\s*([hms]))+\"` fullmatch, ignoring spaces.\n\nLet me write:\n\n```python\nimport re\n\n_FACTEURS = {\"s\": 1, \"m\": 60, \"h\": 3600}\n_PATTERN = re.compile(r\"(?:\\s*(\\d+)\\s*([hms]))+\\s*\", re.IGNORECASE)\n\ndef secondes(texte):\n    if not isinstance(texte, str):\n        raise TypeError(\"texte doit être une chaîne de caractères\")\n    correspondances = _PATTERN.findall(texte)\n    if not correspondances or not _PATTERN.fullmatch(texte):\n        raise ValueError(f\"durée invalide : {texte!r}\")\n    total = 0\n    for valeur, unite in correspondances:\n        total += int(valeur) * _FACTEURS[unite.lower()]\n    return total\n```\n\nNote: fullmatch with pattern that ends with `\\s*` and starts with `\\s*` in group — should be fine. Actually the pattern `(?:\\s*(\\d+)\\s*([hms]))+\\s*` with fullmatch: leading whitespace before first group is consumed by `\\s*` inside group. Good.\n\nCareful: `findall` on a string that doesn't fully match would still return partial matches; the fullmatch check handles that.\n\nAlso handle plain \"90\" as seconds? Maybe add: if the string is only digits, treat as seconds. That's a nice extra. I'll include it as optional. Hmm, might be surprising. I'll include it and note in code comment. Actually the spec says only code. I'll include a comment.\n\nLet me also handle \"1h30\" (missing unit)? No — ambiguous, raise.\n\nLet me finalize.\n\nAlso maybe support \"min\" and \"sec\"? Keep simple but I could add mapping for \"min\", \"h\", \"s\". Let's support: h/heure/heures, m/min/minutes, s/sec/seconde/secondes. That could complicate. I'll do a modest version supporting h, m, s plus \"min\"/\"sec\" aliases? Let's keep it clean: h, m, s only, case-insensitive.\n\nFinal code with docstring and a small test in comments? The user said give only code. I'll give the function with docstring, maybe a `if __name__ == \"__main__\"` block with examples. I think a small test block is fine but might be extra. I'll include doctests in the docstring — elegant.\n\nDoctest: \n>>> secondes('1h30m')\n5400\n>>> secondes('45m')\n2700\n>>> secondes('2h')\n7200\n>>> secondes('90s')\n90\n>>> secondes('1h2m3s')\n3723\n\nCheck: 3600 + 120 + 3 = 3723. Yes.\n\nWrite final.",
+  "appels": null
+ },
+ {
+  "id": "code2",
+  "cat": "code",
+  "ok": true,
+  "detail": "",
+  "duree_s": 10.7,
+  "jetons_sortie": 576,
+  "vitesse_gen": 57.3,
+  "vitesse_lecture": 81.1,
+  "brouillon_acceptes": 378,
+  "brouillon_proposes": 394,
+  "reponse": "```python\ndef romain(n):\n    \"\"\"Convertit un entier de 1 à 3999 en chiffres romains.\n\n    >>> romain(1994)\n    'MCMXCIV'\n    \"\"\"\n    if isinstance(n, bool) or not isinstance(n, int):\n        raise TypeError(\"n doit être un entier\")\n    if not 1 <= n <= 3999:\n        raise ValueError(\"n doit être compris entre 1 et 3999\")\n\n    valeurs = (\n        (1000, \"M\"), (900, \"CM\"), (500, \"D\"), (400, \"CD\"),\n        (100, \"C\"), (90, \"XC\"), (50, \"L\"), (40, \"XL\"),\n        (10, \"X\"), (9, \"IX\"), (5, \"V\"), (4, \"IV\"), (1, \"I\"),\n    )\n\n    resultat = []\n    for valeur, symbole in valeurs:\n        quotient, n = divmod(n, valeur)\n        if quotient:\n            resultat.append(symbole * quotient)\n    return \"\".join(resultat)\n```",
+  "raisonnement": "The user wants a Python function `romain(n)` that converts an integer from 1 to 3999 to Roman numerals. Only code in a python block.\n\nLet me write it with validation perhaps.\n\n```python\ndef romain(n):\n    \"\"\"Convertit un entier de 1 à 3999 en chiffres romains.\"\"\"\n    if not isinstance(n, int) or isinstance(n, bool) or not 1 <= n <= 3999:\n        raise ValueError(\"n doit être un entier compris entre 1 et 3999\")\n    valeurs = [\n        (1000, \"M\"), (900, \"CM\"), (500, \"D\"), (400, \"CD\"),\n        (100, \"C\"), (90, \"XC\"), (50, \"L\"), (40, \"XL\"),\n        (10, \"X\"), (9, \"IX\"), (5, \"V\"), (4, \"IV\"), (1, \"I\"),\n    ]\n    resultat = []\n    for valeur, symbole in valeurs:\n        if n == 0:\n            break\n        quotient, reste = divmod(n, valeur)\n        if quotient:\n            resultat.append(symbole * quotient)\n        n = reste\n    return \"\".join(resultat)\n```\n\nThat's good. Provide only code.",
+  "appels": null
+ },
+ {
+  "id": "code3",
+  "cat": "code",
+  "ok": true,
+  "detail": "",
+  "duree_s": 14.0,
+  "jetons_sortie": 695,
+  "vitesse_gen": 51.9,
+  "vitesse_lecture": 90.1,
+  "brouillon_acceptes": 423,
+  "brouillon_proposes": 544,
+  "reponse": "```python\ndef sans_doublons(liste):\n    \"\"\"Retourne une liste sans doublons, en conservant l'ordre de première apparition.\n\n    >>> sans_doublons([3, 1, 3, 2, 1, 5, 2])\n    [3, 1, 2, 5]\n    \"\"\"\n    vus = set()          # éléments déjà rencontrés (recherche O(1))\n    resultat = []        # éléments conservés, dans l'ordre d'apparition\n\n    for element in liste:\n        if element not in vus:\n            vus.add(element)\n            resultat.append(element)\n\n    return resultat\n\n\n# Variante en une ligne (Python 3.7+ : les dicts conservent l'ordre d'insertion)\n# def sans_doublons(liste):\n#     return list(dict.fromkeys(liste))\n```",
+  "raisonnement": "The user wants a Python function `sans_doublons(liste)` that removes duplicates while keeping the order of first appearance. Only code in a python block.\n\nLet me write a clean implementation, maybe with a seen set for O(n), handling unhashable items gracefully? Keep it simple but robust. I'll provide the code with docstring.\n\nI could give a simple version using dict.fromkeys, but a set-based approach is more explicit. Let me handle unhashable elements with a try/except fallback? That might be over-engineering. I'll provide a straightforward version, maybe mention alternative. The instruction says \"Uniquement le code dans un bloc\" — only code in a block. So I should output just the code block. I can include comments in the code.\n\nLet me write:\n\n```python\ndef sans_doublons(liste):\n    \"\"\"Retire les doublons d'une séquence en conservant l'ordre de première apparition.\"\"\"\n    vus = set()\n    resultat = []\n    for element in liste:\n        if element not in vus:\n            vus.add(element)\n            resultat.append(element)\n    return resultat\n```\n\nMaybe add handling for unhashable elements (lists, dicts) using a fallback with list comparison. I'll keep it simple but add a robust variant? The instruction: only code in a python block. I'll include both? Probably one function is enough. I'll add a small note in comments about unhashable. Actually, I could make it robust:\n\n```python\ndef sans_doublons(liste):\n    vus = set()\n    non_hashables = []\n    resultat = []\n    for element in liste:\n        try:\n            if element in vus:\n                continue\n            vus.add(element)\n        except TypeError:\n            if any(element == vu for vu in non_hashables):\n                continue\n            non_hashables.append(element)\n        resultat.append(element)\n    return resultat\n```\n\nHmm, that's a bit complex. I'll give the simple main version plus a brief comment. I think providing the simple one is best; maybe add the robust version as a second function? The user asked for one function. Keep it simple with a docstring and doctest examples in comments.\n\nI'll output just the code block.",
+  "appels": null
+ },
+ {
+  "id": "code4",
+  "cat": "code",
+  "ok": true,
+  "detail": "",
+  "duree_s": 2.4,
+  "jetons_sortie": 92,
+  "vitesse_gen": 51.7,
+  "vitesse_lecture": 104.2,
+  "brouillon_acceptes": 54,
+  "brouillon_proposes": 74,
+  "reponse": "```python\ndef moyenne(l):\n    if not l:\n        return 0\n    return sum(l) / len(l)\n```",
+  "raisonnement": "The user wants corrected code only, in a python block. The bug: division by zero for empty list. Fix with check.\n\nThey asked: \"donne uniquement le code corrige dans un bloc ```python\" — give only the corrected code.\n\nI should output just the code block.",
+  "appels": null
+ },
+ {
+  "id": "code5",
+  "cat": "code",
+  "ok": true,
+  "detail": "",
+  "duree_s": 5.5,
+  "jetons_sortie": 250,
+  "vitesse_gen": 50.5,
+  "vitesse_lecture": 106.2,
+  "brouillon_acceptes": 147,
+  "brouillon_proposes": 206,
+  "reponse": "```python\ndef parenthesage(s):\n    \"\"\"\n    Renvoie True si les parentheses (), crochets [] et accolades {}\n    de la chaîne s sont correctement équilibrés et imbriqués, sinon False.\n\n    Les autres caractères de s sont ignorés.\n    \"\"\"\n    if s is None:\n        return False\n\n    ouvrants = \"([{\".__class__ and {\"(\": \")\", \"[\": \"]\", \"{\": \"}\"}\n    fermants = set(ouvrants.values())\n    pile = []\n\n    for caractere in s:\n        if caractere in ouvrants:\n            pile.append(caractere)\n        elif caractere in fermants:\n            if not pile or ouvrants[pile.pop()] != caractere:\n                return False\n\n    return not pile\n```",
+  "raisonnement": "The user wants a Python function `parenthesage(s)` that returns True if brackets are balanced and properly nested, else False. Only code in a python block.\n\nLet me write it with a stack.\n\nShould I consider other characters? Just ignore non-bracket characters. Maybe handle empty string -> True.\n\nWrite clean code with docstring.",
+  "appels": null
+ },
+ {
+  "id": "code6",
+  "cat": "code",
+  "ok": true,
+  "detail": "",
+  "duree_s": 10.5,
+  "jetons_sortie": 521,
+  "vitesse_gen": 53.6,
+  "vitesse_lecture": 115.3,
+  "brouillon_acceptes": 320,
+  "brouillon_proposes": 400,
+  "reponse": "```python\ndef fusion(intervalles):\n    \"\"\"\n    Fusionne les intervalles qui se chevauchent ou se touchent.\n\n    Exemple :\n        >>> fusion([[1, 3], [2, 6], [8, 10]])\n        [[1, 6], [8, 10]]\n\n    Retourne une liste de listes (intervalles) triée par point de départ,\n    puis par point de fin.\n    \"\"\"\n    if not intervalles:\n        return []\n\n    # Tri par début, puis par fin ; normalisation si les bornes sont inversées\n    tries = sorted((min(a, b), max(a, b)) for a, b in intervalles)\n\n    resultat = []\n    for debut, fin in tries:\n        if resultat and debut <= resultat[-1][1]:\n            # chevauchement ou contact : on étend l'intervalle courant\n            if fin > resultat[-1][1]:\n                resultat[-1][1] = fin\n        else:\n            resultat.append([debut, fin])\n\n    return resultat\n```",
+  "raisonnement": "The user wants a Python function `fusion(intervalles)` that merges overlapping or touching intervals. Example [[1,3],[2,6],[8,10]] -> [[1,6],[8,10]]. Return a sorted list of lists. Only code in a python block.\n\nNote \"se touchent\" — touching intervals like [1,2] and [2,3] should merge into [1,3]. So condition: if current start <= merged end, merge.\n\nSort by start. Handle empty input. Also maybe handle intervals where start > end? Let's keep simple but robust.\n\nLet me write:\n\n```python\ndef fusion(intervalles):\n    if not intervalles:\n        return []\n    tries = sorted((int(a), int(b)) for a, b in intervalles)\n    resultat = []\n    for debut, fin in tries:\n        if resultat and debut <= resultat[-1][1]:\n            if fin > resultat[-1][1]:\n                resultat[-1][1] = fin\n        else:\n            resultat.append([debut, fin])\n    return resultat\n```\n\nMaybe also handle degenerate intervals (debut > fin) by swapping? I'll add optional normalization. Keep it clean, with docstring in French.\n\nI'll return list of lists.",
+  "appels": null
+ },
+ {
+  "id": "rai1",
+  "cat": "raisonnement",
+  "ok": true,
+  "detail": "",
+  "duree_s": 2.7,
+  "jetons_sortie": 100,
+  "vitesse_gen": 47.6,
+  "vitesse_lecture": 77.0,
+  "brouillon_acceptes": 57,
+  "brouillon_proposes": 86,
+  "reponse": "C'est une devinette classique : « tous **sauf** 9 meurent » signifie que les 9 autres survivent. Le nombre initial de 17 ne change rien — c'est un détail destiné à distraire.\n\nReponse : 9",
+  "raisonnement": "The classic riddle: \"A farmer has 17 sheep. All but 9 die. How many are left?\" Answer: 9.\n\nRespond in French, ending with \"Reponse : 9\".",
+  "appels": null
+ },
+ {
+  "id": "rai2",
+  "cat": "raisonnement",
+  "ok": true,
+  "detail": "",
+  "duree_s": 5.4,
+  "jetons_sortie": 251,
+  "vitesse_gen": 52.2,
+  "vitesse_lecture": 115.0,
+  "brouillon_acceptes": 157,
+  "brouillon_proposes": 186,
+  "reponse": "**Résolution :**\n\nNotons le prix de la balle $x$ (en cents).\n\n- La batte coûte $x + 100$ cents (1,00 $ de plus).\n- Ensemble : $x + (x + 100) = 110$\n\nDonc :\n$$2x + 100 = 110$$\n$$2x = 10$$\n$$x = 5$$\n\n**Vérification :** la balle coûte 5 cents, la batte coûte 105 cents. Total : 110 cents ✓, et la batte coûte bien 100 cents de plus que la balle ✓.\n\n(Note : la réponse intuitive « 10 cents » est fausse, car dans ce cas la batte coûterait 110 cents, soit un total de 120 cents.)\n\nRéponse : 5 cents",
+  "raisonnement": "Classic: bat + ball = 110 cents, bat = ball + 100. So 2*ball + 100 = 110, ball = 5 cents.\n\nAnswer in French.",
+  "appels": null
+ },
+ {
+  "id": "rai3",
+  "cat": "raisonnement",
+  "ok": true,
+  "detail": "",
+  "duree_s": 3.8,
+  "jetons_sortie": 161,
+  "vitesse_gen": 49.4,
+  "vitesse_lecture": 87.1,
+  "brouillon_acceptes": 93,
+  "brouillon_proposes": 136,
+  "reponse": "**Raisonnement :**\n\nSi 5 machines produisent 5 pièces en 5 minutes, c'est que chaque machine fabrique **1 pièce en 5 minutes** (une machine ne va pas plus vite parce que ses voisines travaillent aussi).\n\nAvec 100 machines, chacune fabrique donc sa propre pièce pendant ces 5 minutes : on obtient 100 pièces en 5 minutes.\n\nRéponse : 5",
+  "raisonnement": "Classic: 5 machines make 5 pieces in 5 minutes → each machine makes 1 piece in 5 minutes. 100 machines make 100 pieces in 5 minutes.\n\nAnswer: 5.\n\nThe user asks to end with \"Réponse : <nombre>\". Let me respond in French.",
+  "appels": null
+ },
+ {
+  "id": "rai4",
+  "cat": "raisonnement",
+  "ok": true,
+  "detail": "",
+  "duree_s": 3.2,
+  "jetons_sortie": 156,
+  "vitesse_gen": 57.7,
+  "vitesse_lecture": 95.9,
+  "brouillon_acceptes": 97,
+  "brouillon_proposes": 116,
+  "reponse": "**Calcul :**\n\n- 14 h 40 + 2 h = 16 h 40\n- 16 h 40 + 35 min = 17 h 15\n\nLe train arrive donc à 17 h 15.\n\nReponse : 17 h 15",
+  "raisonnement": "14:40 + 2:35 = 17:15.\n\n14h40 + 2h = 16h40, +35 min = 17h15.\n\nAnswer: \"Réponse : 17 h 15\" — but instruction says terminate with 'Reponse : HH h MM'. So use that format.",
+  "appels": null
+ },
+ {
+  "id": "rai5",
+  "cat": "raisonnement",
+  "ok": true,
+  "detail": "",
+  "duree_s": 4.5,
+  "jetons_sortie": 109,
+  "vitesse_gen": 26.9,
+  "vitesse_lecture": 95.8,
+  "brouillon_acceptes": 66,
+  "brouillon_proposes": 84,
+  "reponse": "Classement du plus grand au plus petit :\n\n1. Marie (plus grande que Paul)\n2. Paul (plus grand que Lea)\n3. Lea (plus grande que Hugo)\n4. Hugo (le plus petit)\n\nLe plus petit est donc Hugo, et le deuxième plus petit est celui juste au-dessus de lui dans la liste.\n\nReponse : Lea",
+  "raisonnement": "Order from tallest: Marie > Paul > Lea > Hugo.\nSmallest is Hugo. Second smallest is Lea.\n\nAnswer: Lea.",
+  "appels": null
+ },
+ {
+  "id": "rai6",
+  "cat": "raisonnement",
+  "ok": true,
+  "detail": "",
+  "duree_s": 10.5,
+  "jetons_sortie": 484,
+  "vitesse_gen": 49.1,
+  "vitesse_lecture": 80.9,
+  "brouillon_acceptes": 286,
+  "brouillon_proposes": 394,
+  "reponse": "## Résolution\n\n**Étape 1 : La baisse de 25 %**\n\nLe prix initial est de 80 $. Une baisse de 25 % signifie que l'article ne coûte plus que 75 % de son prix initial :\n\n$$80 \\times 0{,}75 = 60 \\text{ \\$}$$\n\n**Étape 2 : L'augmentation de 25 %**\n\nL'augmentation porte désormais sur le nouveau prix de 60 $ (et non sur le prix initial !). L'article coûte donc 125 % de 60 $ :\n\n$$60 \\times 1{,}25 = 75 \\text{ \\$}$$\n\n**Remarque importante :** le prix final n'est pas de 80 $ comme on pourrait le croire à première vue. En effet, −25 % puis +25 % donnent un facteur global de $0{,}75 \\times 1{,}25 = 0{,}9375$, soit une perte nette de 6,25 %. L'augmentation de 25 % s'applique à une base plus petite (60 $ au lieu de 80 $), donc elle représente en dollars une somme inférieure à la baisse initiale (15 $ contre 15 $... ici 15 $ de baisse et 15 $ de hausse — attention, vérifions : baisse de 20 $, hausse de 15 $, d'où la perte de 5 $, soit 6,25 % de 80 $).\n\nEn fait : 80 → 60 (baisse de 20 $), puis 60 → 75 (hausse de 15 $). Perte nette : 5 $, soit bien 6,25 % de 80 $.\n\nReponse : 75",
+  "raisonnement": "Start: 80. Decrease 25%: 80 * 0.75 = 60. Increase 25%: 60 * 1.25 = 75.\n\nAnswer: 75.\n\nI should explain reasoning in French, then end with \"Reponse : 75\".",
+  "appels": null
+ },
+ {
+  "id": "ag1",
+  "cat": "agent",
+  "ok": true,
+  "detail": "meteo {\"ville\": \"Montreal\"}",
+  "duree_s": 2.2,
+  "jetons_sortie": 29,
+  "vitesse_gen": 52.1,
+  "vitesse_lecture": 283.6,
+  "brouillon_acceptes": 18,
+  "brouillon_proposes": 20,
+  "reponse": "",
+  "raisonnement": "",
+  "appels": [
+   {
+    "type": "function",
+    "function": {
+     "name": "meteo",
+     "arguments": "{\"ville\":\"Montreal\"}"
+    },
+    "id": "pXdluEH1qMZNGQbPisrtCY4NSVjKbwww"
+   }
+  ]
+ },
+ {
+  "id": "ag2",
+  "cat": "agent",
+  "ok": true,
+  "detail": "lire_fichier {\"chemin\": \"D:\\\\Docs\\\\notes.txt\"}",
+  "duree_s": 2.7,
+  "jetons_sortie": 49,
+  "vitesse_gen": 48.4,
+  "vitesse_lecture": 16.8,
+  "brouillon_acceptes": 31,
+  "brouillon_proposes": 34,
+  "reponse": "",
+  "raisonnement": "The user wants to read the file D:\\Docs\\notes.txt.",
+  "appels": [
+   {
+    "type": "function",
+    "function": {
+     "name": "lire_fichier",
+     "arguments": "{\"chemin\":\"D:\\\\Docs\\\\notes.txt\"}"
+    },
+    "id": "bAaBJ0Ozzhh1XJT1nVYcu8DIg2uaoMR3"
+   }
+  ]
+ },
+ {
+  "id": "ag3",
+  "cat": "agent",
+  "ok": true,
+  "detail": "executer_powershell {\"commande\": \"Get-ChildItem -Path \\\"D:\\\\Videos\\\" -Recurse -File | Sort-Object Length -Descending | Select-Object -First ",
+  "duree_s": 2.4,
+  "jetons_sortie": 114,
+  "vitesse_gen": 54.7,
+  "vitesse_lecture": 73.3,
+  "brouillon_acceptes": 73,
+  "brouillon_proposes": 80,
+  "reponse": "",
+  "raisonnement": "The user is asking for the top 5 largest files in D:\\Videos. I'll use PowerShell.",
+  "appels": [
+   {
+    "type": "function",
+    "function": {
+     "name": "executer_powershell",
+     "arguments": "{\"commande\":\"Get-ChildItem -Path \\\"D:\\\\Videos\\\" -Recurse -File | Sort-Object Length -Descending | Select-Object -First 5 FullName, @{Name=\\\"TailleMo\\\";Expression={[math]::Round($_.Length/1MB,2)}} | Format-Table -AutoSize\"}"
+    },
+    "id": "ZlFW1sYzPMKhQZWvryGeaQ6oRIPGe5A6"
+   }
+  ]
+ },
+ {
+  "id": "ag4",
+  "cat": "agent",
+  "ok": true,
+  "detail": "calculer {\"expression\": \"1234 * 5678\"}",
+  "duree_s": 1.1,
+  "jetons_sortie": 40,
+  "vitesse_gen": 53.3,
+  "vitesse_lecture": 99.4,
+  "brouillon_acceptes": 25,
+  "brouillon_proposes": 28,
+  "reponse": "",
+  "raisonnement": "Simple calculation.",
+  "appels": [
+   {
+    "type": "function",
+    "function": {
+     "name": "calculer",
+     "arguments": "{\"expression\":\"1234 * 5678\"}"
+    },
+    "id": "4OgFvyFt66JD3cTswyDALsy6RTNTVhlK"
+   }
+  ]
+ },
+ {
+  "id": "ag5",
+  "cat": "agent",
+  "ok": true,
+  "detail": "0 appel(s)",
+  "duree_s": 1.6,
+  "jetons_sortie": 70,
+  "vitesse_gen": 51.8,
+  "vitesse_lecture": 68.8,
+  "brouillon_acceptes": 42,
+  "brouillon_proposes": 54,
+  "reponse": "Bonjour ! Je vais très bien, merci 😊 Et vous, comment allez-vous ?\n\nJe suis à votre disposition si vous avez besoin d'aide pour quoi que ce soit : météo, fichiers, calculs, courriels... N'hésitez pas !",
+  "raisonnement": "The user is greeting me in French. I should respond naturally in French.",
+  "appels": null
+ },
+ {
+  "id": "ag6",
+  "cat": "agent",
+  "ok": true,
+  "detail": "envoyer_courriel {\"destinataire\": \"paul@exemple.com\", \"sujet\": \"Report de la réunion de demain\", \"corps\": \"Bonjour Paul,\\n\\nJe t'informe ",
+  "duree_s": 3.3,
+  "jetons_sortie": 150,
+  "vitesse_gen": 53.1,
+  "vitesse_lecture": 75.8,
+  "brouillon_acceptes": 91,
+  "brouillon_proposes": 116,
+  "reponse": "",
+  "raisonnement": "The user wants to send an email to paul@exemple.com conveying that tomorrow's meeting has been postponed to Thursday at 10 o'clock. I can just send the email as is.",
+  "appels": [
+   {
+    "type": "function",
+    "function": {
+     "name": "envoyer_courriel",
+     "arguments": "{\"destinataire\":\"paul@exemple.com\",\"sujet\":\"Report de la réunion de demain\",\"corps\":\"Bonjour Paul,\\n\\nJe t'informe que la réunion prévue demain est reportée à jeudi à 10 h.\\n\\nMerci de prendre note de ce changement et de mettre à jour ton agenda.\\n\\nCordialement\"}"
+    },
+    "id": "l8NUQKr3HzNkxb03vy9njFaTygdYLWHw"
+   }
+  ]
+ }
+]

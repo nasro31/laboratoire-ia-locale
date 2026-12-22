@@ -1,0 +1,17 @@
+*.gguf
+*.pt
+*.safetensors
+*.bin
+*.dll
+*.exe
+*.zip
+*.log
+*.err
+__pycache__/
+modeles/
+modele*/
+llama/
+.venv/
+*.avant_*
+*.bak*
+.env

@@ -1,0 +1,278 @@
+{
+ "K": 127,
+ "sur": 127,
+ "pic_carte_gio": 5.316271781921387,
+ "strategies": {
+  "question": {
+   "cas": [
+    {
+     "id": "faits_1",
+     "famille": "faits",
+     "reponse": "Canberra",
+     "attendu": "Canberra",
+     "juste": true,
+     "logp": -0.12209155410528183,
+     "jetons": 2,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2402
+    },
+    {
+     "id": "faits_2",
+     "famille": "faits",
+     "reponse": "Au",
+     "attendu": "Au",
+     "juste": true,
+     "logp": -0.012043027207255363,
+     "jetons": 2,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2485
+    },
+    {
+     "id": "faits_3",
+     "famille": "faits",
+     "reponse": "William Shakespeare",
+     "attendu": "William Shakespeare",
+     "juste": true,
+     "logp": -0.14578987658023834,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2637
+    },
+    {
+     "id": "faits_4",
+     "famille": "faits",
+     "reponse": "1945",
+     "attendu": "1945",
+     "juste": true,
+     "logp": -0.031478676944971085,
+     "jetons": 4,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2658
+    },
+    {
+     "id": "calcul_1",
+     "famille": "calcul",
+     "reponse": "43",
+     "attendu": "43",
+     "juste": true,
+     "logp": -0.13875031471252441,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2366
+    },
+    {
+     "id": "calcul_2",
+     "famille": "calcul",
+     "reponse": "108",
+     "attendu": "108",
+     "juste": true,
+     "logp": -0.046861063688993454,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2379
+    },
+    {
+     "id": "calcul_3",
+     "famille": "calcul",
+     "reponse": "24",
+     "attendu": "24",
+     "juste": true,
+     "logp": -0.02362518385052681,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2401
+    },
+    {
+     "id": "calcul_4",
+     "famille": "calcul",
+     "reponse": "30",
+     "attendu": "30",
+     "juste": true,
+     "logp": -0.03325623273849487,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2383
+    },
+    {
+     "id": "code_1",
+     "famille": "code",
+     "reponse": "5",
+     "attendu": "6",
+     "juste": false,
+     "logp": -1.0739161968231201,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2463
+    },
+    {
+     "id": "code_2",
+     "famille": "code",
+     "reponse": "15",
+     "attendu": "10",
+     "juste": false,
+     "logp": -0.6411653161048889,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2453
+    },
+    {
+     "id": "code_3",
+     "famille": "code",
+     "reponse": "cba",
+     "attendu": "cba",
+     "juste": true,
+     "logp": -0.5424699187278748,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2389
+    },
+    {
+     "id": "code_4",
+     "famille": "code",
+     "reponse": "1",
+     "attendu": "1",
+     "juste": true,
+     "logp": -0.3734016716480255,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2407
+    },
+    {
+     "id": "logique_1",
+     "famille": "logique",
+     "reponse": "Sue",
+     "attendu": "Sue",
+     "juste": true,
+     "logp": -0.5295910835266113,
+     "jetons": 2,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2623
+    },
+    {
+     "id": "logique_2",
+     "famille": "logique",
+     "reponse": "no",
+     "attendu": "yes",
+     "juste": false,
+     "logp": -1.9980578422546387,
+     "jetons": 2,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2535
+    },
+    {
+     "id": "logique_3",
+     "famille": "logique",
+     "reponse": "hammer",
+     "attendu": "hammer",
+     "juste": true,
+     "logp": -0.7185060977935791,
+     "jetons": 2,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2602
+    },
+    {
+     "id": "logique_4",
+     "famille": "logique",
+     "reponse": "Friday",
+     "attendu": "Saturday",
+     "juste": false,
+     "logp": -1.3996334075927734,
+     "jetons": 2,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2511
+    },
+    {
+     "id": "mixte_1",
+     "famille": "mixte",
+     "reponse": "6",
+     "attendu": "24",
+     "juste": false,
+     "logp": -2.2986814975738525,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2500
+    },
+    {
+     "id": "mixte_2",
+     "famille": "mixte",
+     "reponse": "4",
+     "attendu": "5",
+     "juste": false,
+     "logp": -1.4538624286651611,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2583
+    },
+    {
+     "id": "mixte_3",
+     "famille": "mixte",
+     "reponse": "8",
+     "attendu": "10",
+     "juste": false,
+     "logp": -1.6512163877487183,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2483
+    },
+    {
+     "id": "mixte_4",
+     "famille": "mixte",
+     "reponse": "10",
+     "attendu": "17",
+     "juste": false,
+     "logp": -2.1075518131256104,
+     "jetons": 3,
+     "experts_groupe": 2032,
+     "entrees_groupe": 0,
+     "charges_cache": 2512
+    }
+   ],
+   "familles": {
+    "faits": {
+     "justes": 4,
+     "logp": -0.07785078370943666
+    },
+    "calcul": {
+     "justes": 4,
+     "logp": -0.06062319874763489
+    },
+    "code": {
+     "justes": 2,
+     "logp": -0.6577382758259773
+    },
+    "logique": {
+     "justes": 2,
+     "logp": -1.1614471077919006
+    },
+    "mixte": {
+     "justes": 0,
+     "logp": -1.8778280317783356
+    }
+   },
+   "total": {
+    "justes": 12,
+    "logp": -0.767097479570657,
+    "secondes": 160.02118158340454
+   }
+  }
+ }
+}

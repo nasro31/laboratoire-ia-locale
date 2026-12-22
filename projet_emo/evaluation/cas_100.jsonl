@@ -1,0 +1,100 @@
+{"id": "faits_1", "famille": "faits", "question": "What is the largest planet in our solar system?", "reponses": ["Jupiter"]}
+{"id": "faits_2", "famille": "faits", "question": "What is the chemical symbol for sodium?", "reponses": ["Na"]}
+{"id": "faits_3", "famille": "faits", "question": "Who painted the Mona Lisa?", "reponses": ["Leonardo da Vinci", "da Vinci", "Leonardo"]}
+{"id": "faits_4", "famille": "faits", "question": "What is the capital of Canada?", "reponses": ["Ottawa"]}
+{"id": "faits_5", "famille": "faits", "question": "How many continents are there on Earth?", "reponses": ["7", "seven"]}
+{"id": "faits_6", "famille": "faits", "question": "What is the boiling point of water in degrees Celsius at sea level?", "reponses": ["100", "100 degrees", "100 degrees Celsius", "one hundred"]}
+{"id": "faits_7", "famille": "faits", "question": "What is the capital of Italy?", "reponses": ["Rome"]}
+{"id": "faits_8", "famille": "faits", "question": "Which planet is known as the Red Planet?", "reponses": ["Mars"]}
+{"id": "faits_9", "famille": "faits", "question": "What gas do plants absorb from the air?", "reponses": ["carbon dioxide", "CO2"]}
+{"id": "faits_10", "famille": "faits", "question": "Who developed the theory of relativity?", "reponses": ["Albert Einstein", "Einstein"]}
+{"id": "faits_11", "famille": "faits", "question": "What is the longest river in South America?", "reponses": ["Amazon", "the Amazon", "Amazon River", "the Amazon River"]}
+{"id": "faits_12", "famille": "faits", "question": "What is the capital of Spain?", "reponses": ["Madrid"]}
+{"id": "faits_13", "famille": "faits", "question": "What is the hardest natural substance?", "reponses": ["diamond", "diamonds"]}
+{"id": "faits_14", "famille": "faits", "question": "In what year did humans first land on the Moon?", "reponses": ["1969"]}
+{"id": "faits_15", "famille": "faits", "question": "What is the smallest prime number?", "reponses": ["2", "two"]}
+{"id": "faits_16", "famille": "faits", "question": "What language is mainly spoken in Brazil?", "reponses": ["Portuguese"]}
+{"id": "calcul_1", "famille": "calcul", "question": "What is 38 + 47?", "reponses": ["85", "eighty-five"]}
+{"id": "calcul_2", "famille": "calcul", "question": "What is 93 - 58?", "reponses": ["35", "thirty-five"]}
+{"id": "calcul_3", "famille": "calcul", "question": "What is 7 times 8?", "reponses": ["56", "fifty-six"]}
+{"id": "calcul_4", "famille": "calcul", "question": "What is 81 divided by 9?", "reponses": ["9", "nine"]}
+{"id": "calcul_5", "famille": "calcul", "question": "What is 25 percent of 80?", "reponses": ["20", "twenty"]}
+{"id": "calcul_6", "famille": "calcul", "question": "What is 12 squared?", "reponses": ["144", "one hundred forty-four"]}
+{"id": "calcul_7", "famille": "calcul", "question": "What is 1000 - 1?", "reponses": ["999", "nine hundred ninety-nine"]}
+{"id": "calcul_8", "famille": "calcul", "question": "What is 6 times 7?", "reponses": ["42", "forty-two"]}
+{"id": "calcul_9", "famille": "calcul", "question": "What is 250 + 375?", "reponses": ["625", "six hundred twenty-five"]}
+{"id": "calcul_10", "famille": "calcul", "question": "What is the square root of 81?", "reponses": ["9", "nine"]}
+{"id": "calcul_11", "famille": "calcul", "question": "What is 3 cubed?", "reponses": ["27", "twenty-seven"]}
+{"id": "calcul_12", "famille": "calcul", "question": "What is 50 percent of 46?", "reponses": ["23", "twenty-three"]}
+{"id": "calcul_13", "famille": "calcul", "question": "What is 11 times 11?", "reponses": ["121", "one hundred twenty-one"]}
+{"id": "calcul_14", "famille": "calcul", "question": "What is 100 divided by 4?", "reponses": ["25", "twenty-five"]}
+{"id": "calcul_15", "famille": "calcul", "question": "What is 64 - 29?", "reponses": ["35", "thirty-five"]}
+{"id": "calcul_16", "famille": "calcul", "question": "What is 15 + 27 + 8?", "reponses": ["50", "fifty"]}
+{"id": "code_1", "famille": "code", "question": "What does this Python code print? print(len('hello world'))", "reponses": ["11"]}
+{"id": "code_2", "famille": "code", "question": "What does this Python code print? print(2 ** 5)", "reponses": ["32"]}
+{"id": "code_3", "famille": "code", "question": "What does this Python code print? print('Hello'.upper())", "reponses": ["HELLO"]}
+{"id": "code_4", "famille": "code", "question": "What does this Python code print? print([1, 2, 3][-1])", "reponses": ["3"]}
+{"id": "code_5", "famille": "code", "question": "What does this Python code print? print(10 // 3)", "reponses": ["3"]}
+{"id": "code_6", "famille": "code", "question": "What does this Python code print? print(10 % 3)", "reponses": ["1"]}
+{"id": "code_7", "famille": "code", "question": "What does this Python code print? print(min([7, 2, 9]))", "reponses": ["2"]}
+{"id": "code_8", "famille": "code", "question": "What does this Python code print? print('a' + 'b' * 3)", "reponses": ["abbb"]}
+{"id": "code_9", "famille": "code", "question": "What does this Python code print? print(len([1, [2, 3], 4]))", "reponses": ["3"]}
+{"id": "code_10", "famille": "code", "question": "What does this Python code print? print('python'[0])", "reponses": ["p"]}
+{"id": "code_11", "famille": "code", "question": "What does this Python code print? print(int('7') + 1)", "reponses": ["8"]}
+{"id": "code_12", "famille": "code", "question": "What does this Python code print? print(list(range(3)))", "reponses": ["[0, 1, 2]"]}
+{"id": "code_13", "famille": "code", "question": "What does this Python code print? print('x'.join(['a', 'b']))", "reponses": ["axb"]}
+{"id": "code_14", "famille": "code", "question": "What does this Python code print? print(sum([2, 4, 6]))", "reponses": ["12"]}
+{"id": "code_15", "famille": "code", "question": "What does this Python code print? print(abs(-5))", "reponses": ["5"]}
+{"id": "code_16", "famille": "code", "question": "What does this Python code print? print('banana'.count('a'))", "reponses": ["3"]}
+{"id": "logique_1", "famille": "logique", "question": "Mary is older than John. John is older than Pete. Who is the oldest?", "reponses": ["Mary"]}
+{"id": "logique_2", "famille": "logique", "question": "All cats are animals. Tom is a cat. Is Tom an animal?", "reponses": ["yes"]}
+{"id": "logique_3", "famille": "logique", "question": "Which word does not belong with the others: red, blue, green, chair?", "reponses": ["chair"]}
+{"id": "logique_4", "famille": "logique", "question": "If today is Monday, what day was it yesterday?", "reponses": ["Sunday"]}
+{"id": "logique_5", "famille": "logique", "question": "What comes next in the sequence 2, 4, 6, 8?", "reponses": ["10", "ten"]}
+{"id": "logique_6", "famille": "logique", "question": "What comes next in the sequence 1, 3, 9, 27?", "reponses": ["81", "eighty-one"]}
+{"id": "logique_7", "famille": "logique", "question": "Is a square a kind of rectangle?", "reponses": ["yes"]}
+{"id": "logique_8", "famille": "logique", "question": "If it is raining, the ground is wet. The ground is not wet. Is it raining?", "reponses": ["no"]}
+{"id": "logique_9", "famille": "logique", "question": "Which word does not belong with the others: dog, cat, cow, carrot?", "reponses": ["carrot"]}
+{"id": "logique_10", "famille": "logique", "question": "If today is Friday, what day will it be in four days?", "reponses": ["Tuesday"]}
+{"id": "logique_11", "famille": "logique", "question": "Anna sits to the left of Ben, and Ben sits to the left of Carl. Who sits in the middle?", "reponses": ["Ben"]}
+{"id": "logique_12", "famille": "logique", "question": "What is the opposite of cold?", "reponses": ["hot"]}
+{"id": "logique_13", "famille": "logique", "question": "What letter comes next in the sequence A, C, E, G?", "reponses": ["I"]}
+{"id": "logique_14", "famille": "logique", "question": "Can a person be in two different cities at exactly the same time?", "reponses": ["no"]}
+{"id": "logique_15", "famille": "logique", "question": "Which month comes right after March?", "reponses": ["April"]}
+{"id": "logique_16", "famille": "logique", "question": "What comes next in the sequence 5, 10, 20, 40?", "reponses": ["80", "eighty"]}
+{"id": "mixte_1", "famille": "mixte", "question": "How many wheels do 4 bicycles have in total?", "reponses": ["8", "eight"]}
+{"id": "mixte_2", "famille": "mixte", "question": "How many legs do 5 dogs have in total?", "reponses": ["20", "twenty"]}
+{"id": "mixte_3", "famille": "mixte", "question": "How many letters are in the name of the capital of Italy?", "reponses": ["4", "four"]}
+{"id": "mixte_4", "famille": "mixte", "question": "How many minutes are in 2 hours?", "reponses": ["120", "one hundred twenty"]}
+{"id": "mixte_5", "famille": "mixte", "question": "How many sides do 3 triangles have in total?", "reponses": ["9", "nine"]}
+{"id": "mixte_6", "famille": "mixte", "question": "What is the number of days in a week times 3?", "reponses": ["21", "twenty-one"]}
+{"id": "mixte_7", "famille": "mixte", "question": "How many hours are in 2 days?", "reponses": ["48", "forty-eight"]}
+{"id": "mixte_8", "famille": "mixte", "question": "What is the atomic number of oxygen plus 2?", "reponses": ["10", "ten"]}
+{"id": "mixte_9", "famille": "mixte", "question": "How many letters are in the name of the largest planet in our solar system?", "reponses": ["7", "seven"]}
+{"id": "mixte_10", "famille": "mixte", "question": "How many months are there in 3 years?", "reponses": ["36", "thirty-six"]}
+{"id": "mixte_11", "famille": "mixte", "question": "How many legs do 2 chickens and 1 cow have in total?", "reponses": ["8", "eight"]}
+{"id": "mixte_12", "famille": "mixte", "question": "How many seconds are in 3 minutes?", "reponses": ["180", "one hundred eighty"]}
+{"id": "mixte_13", "famille": "mixte", "question": "How many eggs are in 2 dozen?", "reponses": ["24", "twenty-four"]}
+{"id": "mixte_14", "famille": "mixte", "question": "What is the number of continents minus 2?", "reponses": ["5", "five"]}
+{"id": "mixte_15", "famille": "mixte", "question": "How many fingers are on 3 hands?", "reponses": ["15", "fifteen"]}
+{"id": "mixte_16", "famille": "mixte", "question": "How many weeks are in 28 days?", "reponses": ["4", "four"]}
+{"id": "long_calcul_1", "famille": "long_calcul", "question": "A farmer has 3 fields with 14 cows in each field. He sells 9 cows. How many cows are left?", "reponses": ["33"], "solution": "The farmer has 3 x 14 = 42 cows. After selling 9 he has 42 - 9 = 33. The answer is 33.", "etapes": ["42", "33"]}
+{"id": "long_calcul_2", "famille": "long_calcul", "question": "Tom buys 4 notebooks at 3 dollars each and a pen at 2 dollars. He pays with a 20-dollar bill. How much change does he get?", "reponses": ["6"], "solution": "The notebooks cost 4 x 3 = 12 dollars. With the pen he spends 12 + 2 = 14 dollars. His change is 20 - 14 = 6. The answer is 6.", "etapes": ["12", "14", "6"]}
+{"id": "long_calcul_3", "famille": "long_calcul", "question": "A train travels at 60 km per hour for 3 hours, then at 40 km per hour for 2 hours. How many km does it travel in total?", "reponses": ["260"], "solution": "First it travels 60 x 3 = 180 km. Then it travels 40 x 2 = 80 km. In total it travels 180 + 80 = 260. The answer is 260.", "etapes": ["180", "80", "260"]}
+{"id": "long_calcul_4", "famille": "long_calcul", "question": "A class has 28 students. Half of them are girls. 3 of the girls are absent today. How many girls are present?", "reponses": ["11"], "solution": "Half of 28 is 14 girls. With 3 absent, 14 - 3 = 11 girls are present. The answer is 11.", "etapes": ["11"]}
+{"id": "long_calcul_5", "famille": "long_calcul", "question": "Lisa has 5 boxes with 12 pencils in each box. She gives 17 pencils to her friends. How many pencils does she have left?", "reponses": ["43"], "solution": "Lisa has 5 x 12 = 60 pencils. After giving away 17 she has 60 - 17 = 43. The answer is 43.", "etapes": ["60", "43"]}
+{"id": "long_calcul_6", "famille": "long_calcul", "question": "A baker makes 8 trays of 15 cookies. He packs the cookies in bags of 6. How many bags does he fill?", "reponses": ["20"], "solution": "The baker makes 8 x 15 = 120 cookies. In bags of 6 that is 120 / 6 = 20 bags. The answer is 20.", "etapes": ["120", "20"]}
+{"id": "long_calcul_7", "famille": "long_calcul", "question": "A book has 240 pages. Ali reads 30 pages a day. After 5 days, how many pages are left?", "reponses": ["90"], "solution": "In 5 days Ali reads 30 x 5 = 150 pages. So 240 - 150 = 90 pages are left. The answer is 90.", "etapes": ["150", "90"]}
+{"id": "long_calcul_8", "famille": "long_calcul", "question": "There are 7 rows of chairs with 9 chairs in each row. 18 chairs are empty. How many chairs are taken?", "reponses": ["45"], "solution": "There are 7 x 9 = 63 chairs. With 18 empty, 63 - 18 = 45 chairs are taken. The answer is 45.", "etapes": ["63", "45"]}
+{"id": "long_calcul_9", "famille": "long_calcul", "question": "Mike is 3 times as old as his son. His son is 12 years old. How old will Mike be in 5 years?", "reponses": ["41"], "solution": "Mike is 3 x 12 = 36 years old. In 5 years he will be 36 + 5 = 41. The answer is 41.", "etapes": ["36", "41"]}
+{"id": "long_calcul_10", "famille": "long_calcul", "question": "A tank holds 500 liters and already contains 100 liters. Water flows in at 25 liters per minute. How many minutes until the tank is full?", "reponses": ["16"], "solution": "The tank needs 500 - 100 = 400 more liters. At 25 liters per minute that takes 400 / 25 = 16 minutes. The answer is 16.", "etapes": ["400", "16"]}
+{"id": "long_combine_1", "famille": "long_combine", "question": "Multiply the number of letters in the name of the capital of France by the number of legs of a spider.", "reponses": ["40"], "solution": "The capital of France is Paris, which has 5 letters. A spider has 8 legs. 5 x 8 = 40. The answer is 40.", "etapes": ["40"]}
+{"id": "long_combine_2", "famille": "long_combine", "question": "What is the product of the atomic number of carbon and the atomic number of oxygen?", "reponses": ["48"], "solution": "Carbon has atomic number 6 and oxygen has atomic number 8. 6 x 8 = 48. The answer is 48.", "etapes": ["48"]}
+{"id": "long_combine_3", "famille": "long_combine", "question": "Take the number printed by this Python code and add 10: print(len('hello') * 2)", "reponses": ["20"], "solution": "len('hello') is 5, so the code prints 5 x 2 = 10. Adding 10 gives 10 + 10 = 20. The answer is 20.", "etapes": ["10", "20"]}
+{"id": "long_combine_4", "famille": "long_combine", "question": "How many years passed between the end of World War II and the first Moon landing?", "reponses": ["24"], "solution": "World War II ended in 1945 and the first Moon landing was in 1969. 1969 - 1945 = 24. The answer is 24.", "etapes": ["24"]}
+{"id": "long_combine_5", "famille": "long_combine", "question": "Multiply the number of letters in the name of the largest planet in our solar system by the number of continents.", "reponses": ["49"], "solution": "The largest planet is Jupiter, which has 7 letters. There are 7 continents. 7 x 7 = 49. The answer is 49.", "etapes": ["49"]}
+{"id": "long_combine_6", "famille": "long_combine", "question": "A farm has 2 spiders, 3 ducks and 1 horse. How many legs do these animals have together?", "reponses": ["26"], "solution": "The spiders have 2 x 8 = 16 legs, the ducks have 3 x 2 = 6 legs and the horse has 4 legs. 16 + 6 + 4 = 26. The answer is 26.", "etapes": ["16", "6", "26"]}
+{"id": "long_combine_7", "famille": "long_combine", "question": "What is the boiling point of water in degrees Celsius at sea level minus the number of hours in a day?", "reponses": ["76"], "solution": "Water boils at 100 degrees Celsius and a day has 24 hours. 100 - 24 = 76. The answer is 76.", "etapes": ["76"]}
+{"id": "long_combine_8", "famille": "long_combine", "question": "Let n be the number printed by this Python code: x = [2, 4, 6]; print(x[1] * len(x)). What is n squared?", "reponses": ["144"], "solution": "x[1] is 4 and len(x) is 3, so the code prints 4 x 3 = 12. Then 12 x 12 = 144. The answer is 144.", "etapes": ["12", "144"]}
+{"id": "long_combine_9", "famille": "long_combine", "question": "Multiply the smallest prime number by the number of planets in our solar system.", "reponses": ["16"], "solution": "The smallest prime number is 2 and there are 8 planets. 2 x 8 = 16. The answer is 16.", "etapes": ["16"]}
+{"id": "long_combine_10", "famille": "long_combine", "question": "How many minutes are there in as many hours as a hexagon has sides?", "reponses": ["360"], "solution": "A hexagon has 6 sides, so we need 6 hours. 6 x 60 = 360. The answer is 360.", "etapes": ["360"]}

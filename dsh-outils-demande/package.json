@@ -1,0 +1,14 @@
+{
+  "name": "dsh-outils-demande",
+  "version": "0.1.0",
+  "description": "Cache les outils rares du harnais et laisse le modele les activer lui-meme (activer_outils). Economise ~10 000 jetons par requete. Fait le 21/12/2026.",
+  "type": "module",
+  "main": "src/index.js",
+  "private": true,
+  "license": "MIT",
+  "files": ["src", "cordis.patch.yml"],
+  "dependencies": { "@deepseek-ai/schemastery": "^3.18.1" },
+  "peerDependencies": { "@deepseek-ai/dsh-tools": ">=0.2.0-rc.1" },
+  "peerDependenciesMeta": { "@deepseek-ai/dsh-tools": { "optional": true } },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

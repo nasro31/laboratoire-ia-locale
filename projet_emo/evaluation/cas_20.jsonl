@@ -1,0 +1,20 @@
+{"id": "faits_1", "famille": "faits", "question": "What is the capital of Australia?", "reponses": ["Canberra"]}
+{"id": "faits_2", "famille": "faits", "question": "What is the chemical symbol for gold?", "reponses": ["Au"]}
+{"id": "faits_3", "famille": "faits", "question": "Who wrote the play Romeo and Juliet?", "reponses": ["William Shakespeare", "Shakespeare"]}
+{"id": "faits_4", "famille": "faits", "question": "In what year did World War II end?", "reponses": ["1945"]}
+{"id": "calcul_1", "famille": "calcul", "question": "What is 17 + 26?", "reponses": ["43"]}
+{"id": "calcul_2", "famille": "calcul", "question": "What is 9 times 12?", "reponses": ["108"]}
+{"id": "calcul_3", "famille": "calcul", "question": "What is 144 divided by 6?", "reponses": ["24"]}
+{"id": "calcul_4", "famille": "calcul", "question": "What is 15 percent of 200?", "reponses": ["30"]}
+{"id": "code_1", "famille": "code", "question": "What does this Python code print? print(len('banana'))", "reponses": ["6"]}
+{"id": "code_2", "famille": "code", "question": "What does this Python code print? print(sum(range(5)))", "reponses": ["10"]}
+{"id": "code_3", "famille": "code", "question": "What does this Python code print? print('abc'[::-1])", "reponses": ["cba"]}
+{"id": "code_4", "famille": "code", "question": "What does this Python code print? print(sorted([3, 1, 2])[0])", "reponses": ["1"]}
+{"id": "logique_1", "famille": "logique", "question": "Tom is taller than Ann. Ann is taller than Sue. Who is the shortest?", "reponses": ["Sue"]}
+{"id": "logique_2", "famille": "logique", "question": "All roses are flowers. All flowers need water. Do all roses need water?", "reponses": ["yes", "yes, all roses need water"]}
+{"id": "logique_3", "famille": "logique", "question": "Which word does not belong with the others: apple, banana, hammer, pear?", "reponses": ["hammer"]}
+{"id": "logique_4", "famille": "logique", "question": "If today is Wednesday, what day will it be in three days?", "reponses": ["Saturday"]}
+{"id": "mixte_1", "famille": "mixte", "question": "How many legs do 3 spiders have in total?", "reponses": ["24", "twenty-four"]}
+{"id": "mixte_2", "famille": "mixte", "question": "How many letters are in the name of the capital of France?", "reponses": ["5", "five"]}
+{"id": "mixte_3", "famille": "mixte", "question": "What is the atomic number of carbon plus 4?", "reponses": ["10", "ten"]}
+{"id": "mixte_4", "famille": "mixte", "question": "How many days are there in 2 weeks and 3 days?", "reponses": ["17", "seventeen"]}

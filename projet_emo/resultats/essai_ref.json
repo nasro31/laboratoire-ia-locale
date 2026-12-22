@@ -1,0 +1,62 @@
+{
+ "mode": "ref",
+ "texte": " Paris. Paris is",
+ "invite_s": 27.849573135375977,
+ "median_jeton_s": 34.17774057388306,
+ "etapes": [
+  {
+   "jetons_lus": 5,
+   "s": 27.849573135375977,
+   "appels": 2048,
+   "ssd": 13.33547592163086
+  },
+  {
+   "jetons_lus": 1,
+   "s": 34.17774057388306,
+   "appels": 2048,
+   "ssd": 20.37519407272339
+  },
+  {
+   "jetons_lus": 1,
+   "s": 34.32283306121826,
+   "appels": 2048,
+   "ssd": 20.372024059295654
+  },
+  {
+   "jetons_lus": 1,
+   "s": 34.11605954170227,
+   "appels": 2048,
+   "ssd": 20.36830472946167
+  }
+ ],
+ "places": {
+  "0": [
+   "embed_tokens",
+   "norm",
+   "rotary_emb",
+   "layers.0",
+   "layers.1",
+   "layers.2"
+  ],
+  "disk": [
+   "layers.3",
+   "layers.4",
+   "layers.5",
+   "layers.6",
+   "layers.7",
+   "layers.8",
+   "layers.9",
+   "layers.10",
+   "layers.11",
+   "layers.12",
+   "layers.13",
+   "layers.14",
+   "layers.15",
+   "lm_head"
+  ]
+ },
+ "vram_pic": 5.370659828186035,
+ "rss_pic": 2.9774093627929688,
+ "ram_libre_min": 14.804786682128906,
+ "reservable_min": 5.114234924316406
+}

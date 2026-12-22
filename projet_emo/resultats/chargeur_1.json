@@ -1,0 +1,51 @@
+{
+ "cache_gio": 1.0,
+ "mediane_s": 0.2667875000006461,
+ "moyenne_s": 0.303924275247536,
+ "vram_pic": 2.3800759315490723,
+ "identique": true,
+ "textes": {
+  "geo_court": {
+   "invite_s": 6.377716099999816,
+   "mediane_s": 0.3640861000003497,
+   "max_s": 1.1877295000012964,
+   "trouves": 0.0,
+   "identique": true
+  },
+  "biologie": {
+   "invite_s": 8.200547699998424,
+   "mediane_s": 0.2743231000004016,
+   "max_s": 0.33585560000028636,
+   "trouves": 0.0,
+   "identique": true
+  },
+  "code": {
+   "invite_s": 4.44690780000019,
+   "mediane_s": 0.25495930000033695,
+   "max_s": 0.33357620000060706,
+   "trouves": 0.0,
+   "identique": true
+  },
+  "francais": {
+   "invite_s": 2.9812739999997575,
+   "mediane_s": 0.31187409999984084,
+   "max_s": 0.4145832000012888,
+   "trouves": 0.0,
+   "identique": true
+  },
+  "maths": {
+   "invite_s": 6.974600499999724,
+   "mediane_s": 0.26237919999948645,
+   "max_s": 0.3722636999991664,
+   "trouves": 0.0,
+   "identique": true
+  },
+  "histoire_long": {
+   "invite_s": 5.458313000000999,
+   "mediane_s": 0.25191819999963627,
+   "max_s": 0.3802789000001212,
+   "trouves": 0.0,
+   "identique": true
+  }
+ }
+}

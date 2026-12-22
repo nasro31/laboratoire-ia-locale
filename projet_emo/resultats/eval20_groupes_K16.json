@@ -1,0 +1,820 @@
+{
+ "K": 16,
+ "sur": 127,
+ "pic_carte_gio": 5.316271781921387,
+ "strategies": {
+  "question": {
+   "cas": [
+    {
+     "id": "faits_1",
+     "famille": "faits",
+     "reponse": "Canberra",
+     "attendu": "Canberra",
+     "juste": true,
+     "logp": -0.03783230111002922,
+     "jetons": 2,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 242
+    },
+    {
+     "id": "faits_2",
+     "famille": "faits",
+     "reponse": "Au",
+     "attendu": "Au",
+     "juste": true,
+     "logp": -0.013300150632858276,
+     "jetons": 2,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 243
+    },
+    {
+     "id": "faits_3",
+     "famille": "faits",
+     "reponse": "William Shakespeare",
+     "attendu": "William Shakespeare",
+     "juste": true,
+     "logp": -0.08117684721946716,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 244
+    },
+    {
+     "id": "faits_4",
+     "famille": "faits",
+     "reponse": "1945",
+     "attendu": "1945",
+     "juste": true,
+     "logp": -0.43721669912338257,
+     "jetons": 4,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 243
+    },
+    {
+     "id": "calcul_1",
+     "famille": "calcul",
+     "reponse": "43",
+     "attendu": "43",
+     "juste": true,
+     "logp": -0.07879278063774109,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 242
+    },
+    {
+     "id": "calcul_2",
+     "famille": "calcul",
+     "reponse": "108",
+     "attendu": "108",
+     "juste": true,
+     "logp": -0.05096665024757385,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 241
+    },
+    {
+     "id": "calcul_3",
+     "famille": "calcul",
+     "reponse": "24",
+     "attendu": "24",
+     "juste": true,
+     "logp": -0.021832220256328583,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 240
+    },
+    {
+     "id": "calcul_4",
+     "famille": "calcul",
+     "reponse": "30",
+     "attendu": "30",
+     "juste": true,
+     "logp": -0.03209792822599411,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 242
+    },
+    {
+     "id": "code_1",
+     "famille": "code",
+     "reponse": "5",
+     "attendu": "6",
+     "juste": false,
+     "logp": -1.6579694747924805,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 245
+    },
+    {
+     "id": "code_2",
+     "famille": "code",
+     "reponse": "15",
+     "attendu": "10",
+     "juste": false,
+     "logp": -1.118035078048706,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 243
+    },
+    {
+     "id": "code_3",
+     "famille": "code",
+     "reponse": "cba",
+     "attendu": "cba",
+     "juste": true,
+     "logp": -0.7103783488273621,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 245
+    },
+    {
+     "id": "code_4",
+     "famille": "code",
+     "reponse": "1",
+     "attendu": "1",
+     "juste": true,
+     "logp": -0.3489467203617096,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 244
+    },
+    {
+     "id": "logique_1",
+     "famille": "logique",
+     "reponse": "Sue is the shortest.",
+     "attendu": "Sue",
+     "juste": false,
+     "logp": -0.3876936137676239,
+     "jetons": 5,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 245
+    },
+    {
+     "id": "logique_2",
+     "famille": "logique",
+     "reponse": "No",
+     "attendu": "yes",
+     "juste": false,
+     "logp": -2.8800230026245117,
+     "jetons": 2,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 241
+    },
+    {
+     "id": "logique_3",
+     "famille": "logique",
+     "reponse": "hammer",
+     "attendu": "hammer",
+     "juste": true,
+     "logp": -0.8506081700325012,
+     "jetons": 2,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 246
+    },
+    {
+     "id": "logique_4",
+     "famille": "logique",
+     "reponse": "Saturday",
+     "attendu": "Saturday",
+     "juste": true,
+     "logp": -1.5017075538635254,
+     "jetons": 2,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 242
+    },
+    {
+     "id": "mixte_1",
+     "famille": "mixte",
+     "reponse": "6",
+     "attendu": "24",
+     "juste": false,
+     "logp": -2.6956779956817627,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 244
+    },
+    {
+     "id": "mixte_2",
+     "famille": "mixte",
+     "reponse": "18",
+     "attendu": "5",
+     "juste": false,
+     "logp": -2.4116694927215576,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 243
+    },
+    {
+     "id": "mixte_3",
+     "famille": "mixte",
+     "reponse": "6",
+     "attendu": "10",
+     "juste": false,
+     "logp": -1.8797489404678345,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 244
+    },
+    {
+     "id": "mixte_4",
+     "famille": "mixte",
+     "reponse": "6 days",
+     "attendu": "17",
+     "juste": false,
+     "logp": -2.565293788909912,
+     "jetons": 4,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 242
+    }
+   ],
+   "familles": {
+    "faits": {
+     "justes": 4,
+     "logp": -0.1423814995214343
+    },
+    "calcul": {
+     "justes": 4,
+     "logp": -0.04592239484190941
+    },
+    "code": {
+     "justes": 2,
+     "logp": -0.9588324055075645
+    },
+    "logique": {
+     "justes": 2,
+     "logp": -1.4050080850720406
+    },
+    "mixte": {
+     "justes": 0,
+     "logp": -2.3880975544452667
+    }
+   },
+   "total": {
+    "justes": 12,
+    "logp": -0.9880483878776432,
+    "secondes": 67.07979607582092
+   }
+  },
+  "hasard": {
+   "cas": [
+    {
+     "id": "faits_1",
+     "famille": "faits",
+     "reponse": "Sydney",
+     "attendu": "Canberra",
+     "juste": false,
+     "logp": -2.6919665336608887,
+     "jetons": 2,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 224
+    },
+    {
+     "id": "faits_2",
+     "famille": "faits",
+     "reponse": "\u201cAu\u201d",
+     "attendu": "Au",
+     "juste": false,
+     "logp": -1.9304112195968628,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 227
+    },
+    {
+     "id": "faits_3",
+     "famille": "faits",
+     "reponse": "No one",
+     "attendu": "William Shakespeare",
+     "juste": false,
+     "logp": -3.709977388381958,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 233
+    },
+    {
+     "id": "faits_4",
+     "famille": "faits",
+     "reponse": "1945",
+     "attendu": "1945",
+     "juste": true,
+     "logp": -0.8418556451797485,
+     "jetons": 4,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 235
+    },
+    {
+     "id": "calcul_1",
+     "famille": "calcul",
+     "reponse": "17",
+     "attendu": "43",
+     "juste": false,
+     "logp": -2.957427740097046,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 226
+    },
+    {
+     "id": "calcul_2",
+     "famille": "calcul",
+     "reponse": "9",
+     "attendu": "108",
+     "juste": false,
+     "logp": -3.061732769012451,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 222
+    },
+    {
+     "id": "calcul_3",
+     "famille": "calcul",
+     "reponse": "144",
+     "attendu": "24",
+     "juste": false,
+     "logp": -2.869137763977051,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 220
+    },
+    {
+     "id": "calcul_4",
+     "famille": "calcul",
+     "reponse": "15",
+     "attendu": "30",
+     "juste": false,
+     "logp": -2.9451303482055664,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 223
+    },
+    {
+     "id": "code_1",
+     "famille": "code",
+     "reponse": "1",
+     "attendu": "6",
+     "juste": false,
+     "logp": -2.544806480407715,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 224
+    },
+    {
+     "id": "code_2",
+     "famille": "code",
+     "reponse": "1",
+     "attendu": "10",
+     "juste": false,
+     "logp": -1.8264553546905518,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 225
+    },
+    {
+     "id": "code_3",
+     "famille": "code",
+     "reponse": "9",
+     "attendu": "cba",
+     "juste": false,
+     "logp": -9.73038101196289,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 235
+    },
+    {
+     "id": "code_4",
+     "famille": "code",
+     "reponse": "2",
+     "attendu": "1",
+     "juste": false,
+     "logp": -1.0347025394439697,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 238
+    },
+    {
+     "id": "logique_1",
+     "famille": "logique",
+     "reponse": "Sue",
+     "attendu": "Sue",
+     "juste": true,
+     "logp": -1.0028958320617676,
+     "jetons": 2,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 224
+    },
+    {
+     "id": "logique_2",
+     "famille": "logique",
+     "reponse": "no",
+     "attendu": "yes",
+     "juste": false,
+     "logp": -1.8331884145736694,
+     "jetons": 2,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 233
+    },
+    {
+     "id": "logique_3",
+     "famille": "logique",
+     "reponse": "apple",
+     "attendu": "hammer",
+     "juste": false,
+     "logp": -3.8500237464904785,
+     "jetons": 2,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 234
+    },
+    {
+     "id": "logique_4",
+     "famille": "logique",
+     "reponse": "Wednesday",
+     "attendu": "Saturday",
+     "juste": false,
+     "logp": -4.36461067199707,
+     "jetons": 2,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 217
+    },
+    {
+     "id": "mixte_1",
+     "famille": "mixte",
+     "reponse": "3",
+     "attendu": "24",
+     "juste": false,
+     "logp": -4.680995941162109,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 227
+    },
+    {
+     "id": "mixte_2",
+     "famille": "mixte",
+     "reponse": "3",
+     "attendu": "5",
+     "juste": false,
+     "logp": -2.945984125137329,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 226
+    },
+    {
+     "id": "mixte_3",
+     "famille": "mixte",
+     "reponse": "4",
+     "attendu": "10",
+     "juste": false,
+     "logp": -2.4163291454315186,
+     "jetons": 3,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 237
+    },
+    {
+     "id": "mixte_4",
+     "famille": "mixte",
+     "reponse": "3 weeks",
+     "attendu": "17",
+     "juste": false,
+     "logp": -2.9770491123199463,
+     "jetons": 4,
+     "experts_groupe": 256,
+     "entrees_groupe": 0,
+     "charges_cache": 230
+    }
+   ],
+   "familles": {
+    "faits": {
+     "justes": 1,
+     "logp": -2.2935526967048645
+    },
+    "calcul": {
+     "justes": 0,
+     "logp": -2.9583571553230286
+    },
+    "code": {
+     "justes": 0,
+     "logp": -3.7840863466262817
+    },
+    "logique": {
+     "justes": 1,
+     "logp": -2.7626796662807465
+    },
+    "mixte": {
+     "justes": 0,
+     "logp": -3.255089581012726
+    }
+   },
+   "total": {
+    "justes": 2,
+    "logp": -3.0107530891895293,
+    "secondes": 28.497385501861572
+   }
+  },
+  "evolutif": {
+   "cas": [
+    {
+     "id": "faits_1",
+     "famille": "faits",
+     "reponse": "Canberra",
+     "attendu": "Canberra",
+     "juste": true,
+     "logp": -0.03783230111002922,
+     "jetons": 2,
+     "experts_groupe": 268,
+     "entrees_groupe": 12,
+     "charges_cache": 244
+    },
+    {
+     "id": "faits_2",
+     "famille": "faits",
+     "reponse": "Au",
+     "attendu": "Au",
+     "juste": true,
+     "logp": -0.013300150632858276,
+     "jetons": 2,
+     "experts_groupe": 265,
+     "entrees_groupe": 9,
+     "charges_cache": 247
+    },
+    {
+     "id": "faits_3",
+     "famille": "faits",
+     "reponse": "William Shakespeare",
+     "attendu": "William Shakespeare",
+     "juste": true,
+     "logp": -0.08117684721946716,
+     "jetons": 3,
+     "experts_groupe": 265,
+     "entrees_groupe": 12,
+     "charges_cache": 248
+    },
+    {
+     "id": "faits_4",
+     "famille": "faits",
+     "reponse": "1945",
+     "attendu": "1945",
+     "juste": true,
+     "logp": -0.43721669912338257,
+     "jetons": 4,
+     "experts_groupe": 289,
+     "entrees_groupe": 39,
+     "charges_cache": 263
+    },
+    {
+     "id": "calcul_1",
+     "famille": "calcul",
+     "reponse": "43",
+     "attendu": "43",
+     "juste": true,
+     "logp": -0.07879278063774109,
+     "jetons": 3,
+     "experts_groupe": 264,
+     "entrees_groupe": 8,
+     "charges_cache": 246
+    },
+    {
+     "id": "calcul_2",
+     "famille": "calcul",
+     "reponse": "108",
+     "attendu": "108",
+     "juste": true,
+     "logp": -0.05096665024757385,
+     "jetons": 3,
+     "experts_groupe": 261,
+     "entrees_groupe": 5,
+     "charges_cache": 242
+    },
+    {
+     "id": "calcul_3",
+     "famille": "calcul",
+     "reponse": "24",
+     "attendu": "24",
+     "juste": true,
+     "logp": -0.021832220256328583,
+     "jetons": 3,
+     "experts_groupe": 264,
+     "entrees_groupe": 9,
+     "charges_cache": 241
+    },
+    {
+     "id": "calcul_4",
+     "famille": "calcul",
+     "reponse": "30",
+     "attendu": "30",
+     "juste": true,
+     "logp": -0.03209792822599411,
+     "jetons": 3,
+     "experts_groupe": 265,
+     "entrees_groupe": 10,
+     "charges_cache": 245
+    },
+    {
+     "id": "code_1",
+     "famille": "code",
+     "reponse": "5",
+     "attendu": "6",
+     "juste": false,
+     "logp": -1.6579694747924805,
+     "jetons": 3,
+     "experts_groupe": 264,
+     "entrees_groupe": 8,
+     "charges_cache": 247
+    },
+    {
+     "id": "code_2",
+     "famille": "code",
+     "reponse": "15",
+     "attendu": "10",
+     "juste": false,
+     "logp": -1.118035078048706,
+     "jetons": 3,
+     "experts_groupe": 263,
+     "entrees_groupe": 7,
+     "charges_cache": 247
+    },
+    {
+     "id": "code_3",
+     "famille": "code",
+     "reponse": "cba",
+     "attendu": "cba",
+     "juste": true,
+     "logp": -0.7103783488273621,
+     "jetons": 3,
+     "experts_groupe": 261,
+     "entrees_groupe": 6,
+     "charges_cache": 247
+    },
+    {
+     "id": "code_4",
+     "famille": "code",
+     "reponse": "1",
+     "attendu": "1",
+     "juste": true,
+     "logp": -0.3489467203617096,
+     "jetons": 3,
+     "experts_groupe": 263,
+     "entrees_groupe": 7,
+     "charges_cache": 246
+    },
+    {
+     "id": "logique_1",
+     "famille": "logique",
+     "reponse": "Sue",
+     "attendu": "Sue",
+     "juste": true,
+     "logp": -0.3876936137676239,
+     "jetons": 2,
+     "experts_groupe": 265,
+     "entrees_groupe": 9,
+     "charges_cache": 245
+    },
+    {
+     "id": "logique_2",
+     "famille": "logique",
+     "reponse": "No",
+     "attendu": "yes",
+     "juste": false,
+     "logp": -2.8800230026245117,
+     "jetons": 2,
+     "experts_groupe": 263,
+     "entrees_groupe": 7,
+     "charges_cache": 245
+    },
+    {
+     "id": "logique_3",
+     "famille": "logique",
+     "reponse": "hammer",
+     "attendu": "hammer",
+     "juste": true,
+     "logp": -0.8506081700325012,
+     "jetons": 2,
+     "experts_groupe": 261,
+     "entrees_groupe": 5,
+     "charges_cache": 246
+    },
+    {
+     "id": "logique_4",
+     "famille": "logique",
+     "reponse": "Saturday",
+     "attendu": "Saturday",
+     "juste": true,
+     "logp": -1.5017075538635254,
+     "jetons": 2,
+     "experts_groupe": 263,
+     "entrees_groupe": 7,
+     "charges_cache": 243
+    },
+    {
+     "id": "mixte_1",
+     "famille": "mixte",
+     "reponse": "6",
+     "attendu": "24",
+     "juste": false,
+     "logp": -2.6956779956817627,
+     "jetons": 3,
+     "experts_groupe": 285,
+     "entrees_groupe": 33,
+     "charges_cache": 254
+    },
+    {
+     "id": "mixte_2",
+     "famille": "mixte",
+     "reponse": "12",
+     "attendu": "5",
+     "juste": false,
+     "logp": -2.4116694927215576,
+     "jetons": 3,
+     "experts_groupe": 275,
+     "entrees_groupe": 20,
+     "charges_cache": 252
+    },
+    {
+     "id": "mixte_3",
+     "famille": "mixte",
+     "reponse": "6",
+     "attendu": "10",
+     "juste": false,
+     "logp": -1.8797489404678345,
+     "jetons": 3,
+     "experts_groupe": 270,
+     "entrees_groupe": 15,
+     "charges_cache": 249
+    },
+    {
+     "id": "mixte_4",
+     "famille": "mixte",
+     "reponse": "6 days",
+     "attendu": "17",
+     "juste": false,
+     "logp": -2.565293788909912,
+     "jetons": 4,
+     "experts_groupe": 277,
+     "entrees_groupe": 21,
+     "charges_cache": 256
+    }
+   ],
+   "familles": {
+    "faits": {
+     "justes": 4,
+     "logp": -0.1423814995214343
+    },
+    "calcul": {
+     "justes": 4,
+     "logp": -0.04592239484190941
+    },
+    "code": {
+     "justes": 2,
+     "logp": -0.9588324055075645
+    },
+    "logique": {
+     "justes": 3,
+     "logp": -1.4050080850720406
+    },
+    "mixte": {
+     "justes": 0,
+     "logp": -2.3880975544452667
+    }
+   },
+   "total": {
+    "justes": 13,
+    "logp": -0.9880483878776432,
+    "secondes": 63.36816477775574
+   }
+  }
+ }
+}

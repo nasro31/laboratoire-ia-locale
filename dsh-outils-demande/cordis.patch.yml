@@ -1,0 +1,4 @@
+# dsh-outils-demande : outils rares caches, activables par le modele.
+- insert:
+    - id: outils-demande
+      name: 'dsh-outils-demande'

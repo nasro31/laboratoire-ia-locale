@@ -1,0 +1,407 @@
+[
+ {
+  "id": "fr1",
+  "cat": "francais",
+  "ok": null,
+  "detail": "note manuelle",
+  "duree_s": 6.4,
+  "jetons_sortie": 255,
+  "vitesse_gen": 46.7,
+  "vitesse_lecture": 75.3,
+  "brouillon_acceptes": 115,
+  "brouillon_proposes": 139,
+  "reponse": "Bonjour, je voudrais savoir si la télé LG est toujours rootée après la mise à jour d'hier, parce que le Homebrew Channel ne démarre plus et ça fait deux fois que je redémarre.",
+  "raisonnement": "The user wants a corrected version of a dictated message, keeping the meaning, responding only with the corrected text.\n\nThe message is in French. Let me correct it. \"home brou channel\" — probably \"HDMI/...\"? Hmm, \"home brew channel\"? Likely \"homebrew channel\" — yes! Homebrew Channel is for Wii. But \"télé LG rooter\" — rooting a TV... Actually likely \"Homebrew Channel\" (Wii homebrew). Let's keep it as \"Homebrew Channel\".\n\nCorrected:\n\n\"Bonjour, je voudrais savoir si la télé LG est toujours rootée après la mise à jour d'hier, parce que le Homebrew Channel ne démarre plus et ça fait deux fois que je redémarre.\"\n\nHmm, \"et sa fait deux fois que je redemarre\" — \"et ça fait deux fois que je redémarre\" — maybe \"que j'ai redémarré\". Keep meaning.\n\nRespond only with corrected text.",
+  "appels": null
+ },
+ {
+  "id": "fr2",
+  "cat": "francais",
+  "ok": null,
+  "detail": "note manuelle",
+  "duree_s": 6.1,
+  "jetons_sortie": 232,
+  "vitesse_gen": 41.8,
+  "vitesse_lecture": 84.0,
+  "brouillon_acceptes": 86,
+  "brouillon_proposes": 145,
+  "reponse": "La RAM, c'est le plan de travail de l'ordinateur : une surface étroite mais très rapide où il pose tout ce qu'il est en train d'utiliser, alors que le disque dur est une bibliothèque immense mais lente. Quand vous ouvrez un logiciel ou un fichier, celui-ci doit tenir sur ce plan de travail pour pouvoir réagir instantanément. Si la surface déborde, l'ordinateur est contraint de déposer des éléments sur le disque dur pour libérer de la place, puis de les recharger plus tard — et cette navette entre la bibliothèque et le plan de travail prend beaucoup plus de temps. Résultat : les clics mettent à répondre, les applications se figent par intermittence, et l'ordinateur donne l'impression d'être « fatigué » alors qu'il passe simplement son temps à faire les cent pas entre deux stockages.",
+  "raisonnement": "The user wants a French explanation, max 4 sentences, for a non-technical person, about RAM and why computers slow down when it's full. Let me write clearly with an analogy.\n\nKeep it to 4 sentences max.",
+  "appels": null
+ },
+ {
+  "id": "fr3",
+  "cat": "francais",
+  "ok": null,
+  "detail": "note manuelle",
+  "duree_s": 8.5,
+  "jetons_sortie": 348,
+  "vitesse_gen": 44.2,
+  "vitesse_lecture": 78.8,
+  "brouillon_acceptes": 142,
+  "brouillon_proposes": 205,
+  "reponse": "**Objet : Fuite d'eau sous l'évier de la cuisine – demande d'intervention**\n\nMadame, Monsieur,\n\nJe me permets de vous contacter au sujet d'une fuite d'eau que j'ai constatée sous l'évier de la cuisine du logement situé [adresse].\n\nL'eau s'écoule régulièrement au niveau du siphon et s'accumule au fond du meuble. J'ai placé une bassine et des serviettes pour limiter les dégâts, mais la situation pourrait rapidement s'aggraver.\n\nAfin d'éviter tout dommage au logement et aux meubles, seriez-vous en mesure de faire intervenir un plombier cette semaine ? Je suis disponible [exemples de créneaux : mardi entre 9h et 12h, mercredi après 17h30, ou jeudi toute la journée] et peux bien entendu ajuster ces créneaux selon vos contraintes.\n\nJe reste à votre disposition pour toute information complémentaire ou pour vous transmettre des photos si nécessaire.\n\nJe vous remercie par avance de votre réactivité et vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]\n[Adresse du logement]\n[Téléphone]\n[Adresse e-mail]",
+  "raisonnement": "The user wants a short, polite email to a landlord reporting a water leak under the kitchen sink, asking for intervention this week. \"Tutoiement interdit\" means no \"tu\" — use \"vous\". Let me write in French, formal register.\n\nI should include a subject line, proper structure, placeholders for names/dates/addresses.\n\nLet me write it.",
+  "appels": null
+ },
+ {
+  "id": "fr4",
+  "cat": "francais",
+  "ok": null,
+  "detail": "note manuelle",
+  "duree_s": 4.0,
+  "jetons_sortie": 152,
+  "vitesse_gen": 46.7,
+  "vitesse_lecture": 116.3,
+  "brouillon_acceptes": 68,
+  "brouillon_proposes": 83,
+  "reponse": "- **Nouveau mode hors ligne** introduit par la mise à jour, mais avec une surconsommation de batterie.\n- **Synchronisation des photos plus lente**, selon les retours utilisateurs.\n- **Correctif annoncé sous deux semaines** ; en attendant, il est recommandé de désactiver la synchronisation automatique.",
+  "raisonnement": "The user wants a summary in at most 3 bullet points, in French. Let me produce a concise summary.\n\nKey points:\n1. New offline mode introduced in the update but increases battery consumption.\n2. Users report slower photo sync.\n3. Team promises a fix within two weeks and recommends disabling automatic sync meanwhile.\n\nThat's naturally 3 bullets. Keep it tight.",
+  "appels": null
+ },
+ {
+  "id": "fr5",
+  "cat": "francais",
+  "ok": true,
+  "detail": "",
+  "duree_s": 0.9,
+  "jetons_sortie": 28,
+  "vitesse_gen": 47.6,
+  "vitesse_lecture": 82.2,
+  "brouillon_acceptes": 13,
+  "brouillon_proposes": 14,
+  "reponse": "Ottawa",
+  "raisonnement": "The user asks in French: \"What is the capital of Canada? Answer in one word.\" Answer: Ottawa.",
+  "appels": null
+ },
+ {
+  "id": "fr6",
+  "cat": "francais",
+  "ok": null,
+  "detail": "note manuelle",
+  "duree_s": 9.4,
+  "jetons_sortie": 406,
+  "vitesse_gen": 45.7,
+  "vitesse_lecture": 84.1,
+  "brouillon_acceptes": 172,
+  "brouillon_proposes": 234,
+  "reponse": "**Traduction :**\n\n« J'aimerais y réfléchir une nuit avant de me décider, mais ne me laisse pas traîner pour autant. »\n\n**Variantes selon le ton :**\n\n- Plus familier : « Je vais y réfléchir un peu avant de trancher, mais sans m'éterniser là-dessus. »\n- Plus soutenu : « Je préfère laisser mûrir ma réflexion avant de prendre ma décision, mais je ne veux pas pour autant me laisser embarquer. »\n\n*Note : si « make a call » désigne ici un appel téléphonique et non une décision, on dirait plutôt : « Je préfère y réfléchir une nuit avant de passer l'appel, mais ne me laisse pas trop attendre. »*",
+  "raisonnement": "The user wants a natural French translation, not word-for-word.\n\n\"I'd rather sleep on it before making a call, but don't let me drag my feet.\"\n\n\"Sleep on it\" = \"y réfléchir / prendre une nuit pour y réfléchir / laisser mûrir ma réflexion\"\n\"make a call\" = \"trancher / prendre une décision\" (in this context \"make a call\" means make a decision, though it could mean phone call — most likely decision)\n\"don't let me drag my feet\" = \"ne me laisse pas traîner en route / ne me laisse pas trop attendre / mais ne m'éternise pas là-dessus\"\n\nNatural French: \"J'aimerais y réfléchir une nuit avant de trancher, mais ne me laisse pas trop traîner pour autant.\"\n\nOr: \"Je préfère prendre une nuit pour y réfléchir avant de me décider, mais sans tarder trop, hein.\"\n\nLet me offer a main translation plus maybe a couple variants.\n\n\"Je voudrais y réfléchir une nuit avant de me décider, mais ne me laisse pas trop traîner non plus.\"\n\nI'll give a main option and a couple of alternatives with slightly different registers.",
+  "appels": null
+ },
+ {
+  "id": "code1",
+  "cat": "code",
+  "ok": true,
+  "detail": "",
+  "duree_s": 36.0,
+  "jetons_sortie": 1660,
+  "vitesse_gen": 48.1,
+  "vitesse_lecture": 50.0,
+  "brouillon_acceptes": 764,
+  "brouillon_proposes": 895,
+  "reponse": "```python\nimport re\n\n_FACTEURS = {\"j\": 86400, \"h\": 3600, \"m\": 60, \"s\": 1}\n_MOTIF = re.compile(r\"(\\d+(?:\\.\\d+)?)\\s*([jhdms])\", re.IGNORECASE)\n\n\ndef secondes(texte):\n    \"\"\"Convertit une durée textuelle en nombre total de secondes (int).\n\n    Exemples : '1h30m' -> 5400, '45m' -> 2700, '2h' -> 7200,\n               '90s' -> 90, '1h2m3s' -> 3723\n    \"\"\"\n    if isinstance(texte, bool):\n        raise TypeError(\"une chaîne de caractères est attendue\")\n    if isinstance(texte, (int, float)):\n        return int(texte)\n\n    chaine = str(texte).strip().lower().replace(\",\", \".\")\n    if not chaine:\n        raise ValueError(\"durée vide\")\n\n    total = 0\n    position = 0\n    for trouve in _MOTIF.finditer(chaine):\n        if trouve.start() != position:\n            raise ValueError(f\"format de durée invalide : {texte!r}\")\n        total += round(float(trouve.group(1)) * _FACTEURS[trouve.group(2)])\n        position = trouve.end()\n\n    if position != len(chaine):\n        raise ValueError(f\"format de durée invalide : {texte!r}\")\n\n    return int(total)\n```",
+  "raisonnement": "The user wants a Python function `secondes(texte)` that converts durations like '1h30m', '45m', '2h', '90s', '1h2m3s' into total seconds (int). Only code in a python block.\n\nLet me write a robust implementation using regex.\n\nHandle optional whitespace, case-insensitive, maybe support days? Keep it simple but robust. Raise ValueError on invalid input.\n\nLet me write:\n\n```python\nimport re\n\n_UNITES = {\"h\": 3600, \"m\": 60, \"s\": 1}\n_PATTERN = re.compile(r\"(\\d+(?:[.,]\\d+)?)\\s*([hms])\", re.IGNORECASE)\n\n\ndef secondes(texte):\n    \"\"\"Convertit une durée ('1h30m', '45m', '90s'...) en nombre de secondes (int).\"\"\"\n    if isinstance(texte, (int, float)) and not isinstance(texte, bool):\n        return int(texte)\n    chaine = str(texte).strip().lower().replace(\",\", \".\")\n    if not chaine:\n        raise ValueError(\"durée vide\")\n    total = 0\n    position = 0\n    for valeur, unite in _PATTERN.findall(chaine):\n        debut = chaine.index(valeur, position)  # hmm, better to use finditer\n        ...\n```\n\nBetter use finditer and track position to validate that everything is consumed.\n\n```python\ndef secondes(texte):\n    chaine = str(texte).strip().lower()\n    if not chaine:\n        raise ValueError(\"chaîne de durée vide\")\n    total = 0\n    position = 0\n    for match in _PATTERN.finditer(chaine):\n        if match.start() != position:\n            raise ValueError(f\"format de durée invalide : {texte!r}\")\n        total += int(float(match.group(1)) * _UNITES[match.group(2)])\n        position = match.end()\n    if position != len(chaine):\n        raise ValueError(f\"format de durée invalide : {texte!r}\")\n    return int(total)\n```\n\nWait: with `\\s*` after digits, match.end() would include trailing spaces; then a trailing space at end of string would fail validation. But we strip the string so trailing spaces removed. Internal spaces like '1h 30m' — match '1h ' includes trailing space, then next match starts at '3', position matches. Good. But '1 h 30 m' — pattern requires digits then optional spaces then unit; '1 ' then 'h' — that's fine, `\\d+\\s*[hms]` matches '1 h'. Good.\n\nAlso should handle floats: '1.5h' → 5400. int(float * unit) may have rounding; use round instead? For 1.5h exactly 5400.0. Use int(round(...)). Let's do total += round(float(v) * factor) then int. Actually simpler: accumulate as float and round at end. But careful with float errors. Use Decimal? Overkill. I'll use round on each addition.\n\nAlso maybe support 'd' for days and 'min'? Keep it reasonable — maybe add 'j' and 'd' for days as bonus. The spec only mentions h, m, s. I'll add optional support for 'j'/'d' (days) — it's harmless. Hmm, but 'd' isn't requested; adding could be fine. I'll keep it simple with h/m/s plus maybe 'j'. I'll include days as a small bonus but mention nothing (only code allowed). Actually \"Donne uniquement le code\" — so no explanation. I could include a docstring.\n\nLet me finalize.\n\nEdge: input already int? Not needed but harmless.\n\nFinal code:\n\n```python\nimport re\n\n_FACTEURS = {\"j\": 86400, \"h\": 3600, \"m\": 60, \"s\": 1}\n_MOTIF = re.compile(r\"(\\d+(?:\\.\\d+)?)\\s*([jhdms])\", re.IGNORECASE)\n\n\ndef secondes(texte):\n    \"\"\"Convertit une durée textuelle en nombre de secondes (int).\n\n    Exemples : '1h30m' -> 5400, '45m' -> 2700, '2h' -> 7200,\n               '90s' -> 90, '1h2m3s' -> 3723\n    \"\"\"\n    if isinstance(texte, bool):\n        raise TypeError(\"texte attendu\")\n    if isinstance(texte, (int, float)):\n        return int(texte)\n\n    chaine = str(texte).strip().lower().replace(\",\", \".\")\n    if not chaine:\n        raise ValueError(\"durée vide\")\n\n    total = 0\n    position = 0\n    for motif in _MOTIF.finditer(chaine):\n        if motif.start() != position:\n            raise ValueError(f\"format de durée invalide : {texte!r}\")\n        total += round(float(motif.group(1)) * _FACTEURS[motif.group(2)])\n        position = motif.end()\n    if position != len(chaine):\n        raise ValueError(f\"format de durée invalide : {texte!r}\")\n    return int(total)\n```\n\nNote: 'h' and 'd' both in ",
+  "appels": null
+ },
+ {
+  "id": "code2",
+  "cat": "code",
+  "ok": true,
+  "detail": "",
+  "duree_s": 12.7,
+  "jetons_sortie": 602,
+  "vitesse_gen": 49.8,
+  "vitesse_lecture": 84.7,
+  "brouillon_acceptes": 294,
+  "brouillon_proposes": 307,
+  "reponse": "```python\ndef romain(n):\n    \"\"\"Convertit un entier de 1 à 3999 en chiffres romains.\n\n    >>> romain(1994)\n    'MCMXCIV'\n    \"\"\"\n    if isinstance(n, bool) or not isinstance(n, int) or not 1 <= n <= 3999:\n        raise ValueError(\"n doit être un entier compris entre 1 et 3999\")\n\n    valeurs = (\n        (1000, \"M\"), (900, \"CM\"), (500, \"D\"), (400, \"CD\"),\n        (100, \"C\"), (90, \"XC\"), (50, \"L\"), (40, \"XL\"),\n        (10, \"X\"), (9, \"IX\"), (5, \"V\"), (4, \"IV\"), (1, \"I\"),\n    )\n\n    resultat = []\n    for valeur, symbole in valeurs:\n        quotient, n = divmod(n, valeur)\n        if quotient:\n            resultat.append(symbole * quotient)\n    return \"\".join(resultat)\n```",
+  "raisonnement": "The user wants a Python function `romain(n)` converting integer 1 to 3999 to Roman numerals. Only code in a python block.\n\nLet me write it with validation maybe. Keep it simple.\n\nThey said \"Uniquement le code dans un bloc ```python\" — only code in a python block. So I should output just the code block, no extra text.\n\nLet me write:\n\n```python\ndef romain(n):\n    \"\"\"Convertit un entier de 1 à 3999 en chiffres romains.\"\"\"\n    if not isinstance(n, int) or isinstance(n, bool) or not 1 <= n <= 3999:\n        raise ValueError(\"n doit être un entier compris entre 1 et 3999\")\n    valeurs = [\n        (1000, \"M\"), (900, \"CM\"), (500, \"D\"), (400, \"CD\"),\n        (100, \"C\"), (90, \"XC\"), (50, \"L\"), (40, \"XL\"),\n        (10, \"X\"), (9, \"IX\"), (5, \"V\"), (4, \"IV\"), (1, \"I\"),\n    ]\n    resultat = []\n    for valeur, symbole in valeurs:\n        if n == 0:\n            break\n        quotient, reste = divmod(n, valeur)\n        if quotient:\n            resultat.append(symbole * quotient)\n        n = reste\n    return \"\".join(resultat)\n```\n\nThat's good.",
+  "appels": null
+ },
+ {
+  "id": "code3",
+  "cat": "code",
+  "ok": true,
+  "detail": "",
+  "duree_s": 18.5,
+  "jetons_sortie": 874,
+  "vitesse_gen": 48.6,
+  "vitesse_lecture": 94.9,
+  "brouillon_acceptes": 399,
+  "brouillon_proposes": 474,
+  "reponse": "```python\ndef sans_doublons(liste):\n    \"\"\"\n    Retourne une nouvelle liste contenant chaque élément de `liste`\n    une seule fois, en conservant l'ordre de première apparition.\n\n    >>> sans_doublons([3, 1, 3, 2, 1, 5, 2])\n    [3, 1, 2, 5]\n    >>> sans_doublons([\"a\", \"b\", \"a\", \"c\", \"b\"])\n    ['a', 'b', 'c']\n    >>> sans_doublons([])\n    []\n    \"\"\"\n    vus = set()      # éléments déjà rencontrés -> recherche en O(1)\n    resultat = []\n\n    for element in liste:\n        try:\n            if element in vus:\n                continue\n            vus.add(element)\n        except TypeError:\n            # Élément non hachable (liste, dict, set...) : comparaison séquentielle\n            if any(element == deja_vu for deja_vu in resultat):\n                continue\n        resultat.append(element)\n\n    return resultat\n\n\nif __name__ == \"__main__\":\n    print(sans_doublons([3, 1, 3, 2, 1, 5, 2]))\n    print(sans_doublons([[1, 2], [1, 2], [3]]))\n```",
+  "raisonnement": "The user wants a Python function `sans_doublons(liste)` that removes duplicates while preserving first-occurrence order. Only code in a python block.\n\nLet me write it, maybe with a simple loop and a seen set. Perhaps also handle unhashable items? Keep it simple but robust. I'll provide the code with a docstring and comments in French.\n\nI could offer a version that works with unhashable elements too, but that complicates. Let's provide the main solution with a set, and maybe a fallback for unhashable types. Keep it clean.\n\nI'll write:\n\n```python\ndef sans_doublons(liste):\n    \"\"\"Retire les doublons d'une liste en conservant l'ordre de première apparition.\"\"\"\n    vus = set()\n    resultat = []\n    for element in liste:\n        if element not in vus:\n            vus.add(element)\n            resultat.append(element)\n    return resultat\n```\n\nMaybe add handling for unhashable: use try/except TypeError falling back to list-based check. I'll include that as a robust version. The user said \"Uniquement le code dans un bloc\" — so just the code block, no extra prose. I'll include a small example maybe inside comments or a `if __name__ == \"__main__\":` block. Keep it minimal but useful.\n\nI'll give one block with the function plus a robust variant? Better: single function, with fallback for unhashable.\n\nLet me write:\n\n```python\ndef sans_doublons(liste):\n    \"\"\"\n    Retourne une liste sans doublons, en conservant l'ordre de première apparition.\n\n    >>> sans_doublons([3, 1, 3, 2, 1, 5])\n    [3, 1, 2, 5]\n    \"\"\"\n    vus = set()          # éléments déjà rencontrés (rapide : O(1))\n    resultat = []\n\n    for element in liste:\n        try:\n            if element in vus:\n                continue\n            vus.add(element)\n        except TypeError:          # élément non hachable (liste, dict, ...)\n            if any(element == deja_vu for deja_vu in resultat):\n                continue\n        resultat.append(element)\n\n    return resultat\n```\n\nNote: `element in vus` with unhashable raises TypeError, so the try covers both. Good.\n\nCareful: if element is unhashable, `element in vus` raises TypeError before continue — handled. Good.\n\nAdd a doctest example. That's fine.",
+  "appels": null
+ },
+ {
+  "id": "code4",
+  "cat": "code",
+  "ok": true,
+  "detail": "",
+  "duree_s": 2.7,
+  "jetons_sortie": 94,
+  "vitesse_gen": 44.8,
+  "vitesse_lecture": 108.1,
+  "brouillon_acceptes": 43,
+  "brouillon_proposes": 51,
+  "reponse": "```python\ndef moyenne(l):\n    if not l:\n        return 0\n    return sum(l) / len(l)\n```",
+  "raisonnement": "The user wants only the corrected code in a python block. Fix: handle empty list.\n\nThey asked \"donne uniquement le code corrige dans un bloc ```python\". So just output the code block.\n\nShould I add a brief explanation? They said only the code. So output only the block.",
+  "appels": null
+ },
+ {
+  "id": "code5",
+  "cat": "code",
+  "ok": true,
+  "detail": "",
+  "duree_s": 10.6,
+  "jetons_sortie": 489,
+  "vitesse_gen": 48.4,
+  "vitesse_lecture": 110.1,
+  "brouillon_acceptes": 226,
+  "brouillon_proposes": 262,
+  "reponse": "```python\ndef parenthesage(s):\n    \"\"\"\n    Retourne True si les parenthèses (), crochets [] et accolades {}\n    de la chaîne s sont équilibrés et correctement imbriqués, False sinon.\n\n    Les autres caractères sont ignorés.\n\n    >>> parenthesage(\"{[()]}\")\n    True\n    >>> parenthesage(\"([)]\")\n    False\n    >>> parenthesage(\"a(b[c]d)e\")\n    True\n    >>> parenthesage(\"((())\")\n    False\n    >>> parenthesage(\"\")\n    True\n    \"\"\"\n    ouvrants = \"([{\"\n    fermants = \")]}\"\n    correspondance = {f: o for f, o in zip(fermants, ouvrants)}\n\n    pile = []\n    for caractere in s:\n        if caractere in ouvrants:\n            pile.append(caractere)\n        elif caractere in fermants:\n            if not pile or pile.pop() != correspondance[caractere]:\n                return False\n    return not pile\n```",
+  "raisonnement": "The user wants a Python function `parenthesage(s)` that returns True if brackets are balanced and properly nested, else False. Only code in a python block.\n\nLet me write it with a stack.\n\nConsider whether to ignore other characters. Typically just handle brackets. I'll write clean code with docstring.\n\nShould I handle other characters? Probably just ignore non-bracket characters. I'll do that.\n\nLet me write:\n\n```python\ndef parenthesage(s):\n    \"\"\"Retourne True si les (), [] et {} de s sont équilibrés et correctement imbriqués.\"\"\"\n    paires = {')': '(', ']': '[', '}': '{'}\n    pile = []\n    for caractere in s:\n        if caractere in '([{':\n            pile.append(caractere)\n        elif caractere in paires:\n            if not pile or pile.pop() != paires[caractere]:\n                return False\n    return not pile\n```\n\nThat's it. Maybe add examples in comments. Only code in the block — so no text outside? \"Uniquement le code dans un bloc ```python\" — I should output only the code block.",
+  "appels": null
+ },
+ {
+  "id": "code6",
+  "cat": "code",
+  "ok": true,
+  "detail": "",
+  "duree_s": 9.9,
+  "jetons_sortie": 443,
+  "vitesse_gen": 48.6,
+  "vitesse_lecture": 116.0,
+  "brouillon_acceptes": 206,
+  "brouillon_proposes": 236,
+  "reponse": "```python\ndef fusion(intervalles):\n    \"\"\"\n    Fusionne les intervalles qui se chevauchent ou se touchent.\n\n    Paramètres\n    ----------\n    intervalles : iterable de couples/paires [début, fin]\n\n    Renvoie\n    -------\n    list[list] : liste triée d'intervalles fusionnés, ex. [[1, 6], [8, 10]]\n    \"\"\"\n    # Normalisation : on accepte tuples, listes, chaînes ignorées, etc.\n    intervals = sorted(([int(a), int(b)] for a, b in intervalles), key=lambda iv: (iv[0], iv[1]))\n\n    resultat = []\n    for debut, fin in intervals:\n        if resultat and debut <= resultat[-1][1]:\n            # Chevauchement ou simple contact : on étend l'intervalle courant\n            resultat[-1][1] = max(resultat[-1][1], fin)\n        else:\n            resultat.append([debut, fin])\n\n    return resultat\n\n\nif __name__ == \"__main__\":\n    print(fusion([[1, 3], [2, 6], [8, 10]]))          # [[1, 6], [8, 10]]\n    print(fusion([[1, 4], [4, 5]]))                  # [[1, 5]]\n    print(fusion([[3, 5], [1, 2], [6, 8], [2, 3]]))  # [[1, 5], [6, 8]]\n    print(fusion([]))                                # []\n```",
+  "raisonnement": "The user wants a Python function `fusion(intervalles)` that merges overlapping or touching intervals. Return a sorted list of lists. Only code in a python block.\n\nTouching means e.g. [1,2] and [2,3] -> [1,3].\n\nLet me write it.\n\nAlso handle empty input, maybe unsorted input.\n\nWrite clean code with docstring.",
+  "appels": null
+ },
+ {
+  "id": "rai1",
+  "cat": "raisonnement",
+  "ok": true,
+  "detail": "",
+  "duree_s": 3.4,
+  "jetons_sortie": 121,
+  "vitesse_gen": 41.9,
+  "vitesse_lecture": 81.3,
+  "brouillon_acceptes": 50,
+  "brouillon_proposes": 71,
+  "reponse": "« Tous sauf 9 meurent » signifie que les 9 autres survivent — donc il reste 9 moutons. Le chiffre 17 ne sert que de piège : ce n'est pas lui qu'il faut retrancher, mais bien les 8 qui meurent.\n\nReponse : 9",
+  "raisonnement": "The classic riddle: \"A farmer has 17 sheep. All but 9 die. How many are left?\" Answer: 9.\n\nThe user asks in French, wants answer ending with 'Reponse : <nombre>'.\n\nLet me explain briefly.",
+  "appels": null
+ },
+ {
+  "id": "rai2",
+  "cat": "raisonnement",
+  "ok": true,
+  "detail": "",
+  "duree_s": 6.3,
+  "jetons_sortie": 262,
+  "vitesse_gen": 45.5,
+  "vitesse_lecture": 117.4,
+  "brouillon_acceptes": 123,
+  "brouillon_proposes": 138,
+  "reponse": "## Résolution\n\nPosons :\n- **b** = prix de la balle (en cents)\n- **b + 100** = prix de la batte (1,00 $ = 100 cents de plus)\n\nL'équation du total :\n\n$$b + (b + 100) = 110$$\n\n$$2b + 100 = 110$$\n\n$$2b = 10$$\n\n$$b = 5$$\n\n**Vérification :** la balle coûte 5 cents, la batte coûte 105 cents. Total : 5 + 105 = 110 cents ✓, et la batte coûte bien 100 cents de plus que la balle ✓.\n\n(L'intuition erronée « 10 cents » échoue car 10 + 110 = 120 ≠ 110.)\n\nRéponse : 5 cents",
+  "raisonnement": "Classic: bat + ball = 110 cents, bat = ball + 100. So 2*ball + 100 = 110, ball = 5 cents.\n\nAnswer in French.",
+  "appels": null
+ },
+ {
+  "id": "rai3",
+  "cat": "raisonnement",
+  "ok": true,
+  "detail": "",
+  "duree_s": 6.7,
+  "jetons_sortie": 286,
+  "vitesse_gen": 46.1,
+  "vitesse_lecture": 92.3,
+  "brouillon_acceptes": 129,
+  "brouillon_proposes": 157,
+  "reponse": "## Raisonnement\n\n**Étape 1 : Trouver le débit d'une machine**\n\nSi 5 machines produisent 5 pièces en 5 minutes, alors chaque machine produit **1 pièce en 5 minutes**.\n\n(Attention au piège : ce n'est pas « 1 pièce par minute », ni « 5 pièces en 5 minutes par machine ».)\n\n**Étape 2 : Appliquer à 100 machines**\n\nChaque machine travaille en parallèle et met toujours 5 minutes pour produire sa pièce.\n\n- 100 machines × 1 pièce chacune en 5 minutes = 100 pièces en 5 minutes.\n\n**Vérification par proportionnalité :**\n\n| Machines | Pièces | Temps |\n|---|---|---|\n| 5 | 5 | 5 min |\n| 100 | 100 | 5 min |\n\nLe nombre de machines et le nombre de pièces augmentent dans le même rapport (×20), donc le temps reste inchangé.\n\nRéponse : 5",
+  "raisonnement": "Classic riddle: 5 machines make 5 pieces in 5 minutes → each machine makes 1 piece in 5 minutes. So 100 machines make 100 pieces in 5 minutes.\n\nAnswer: 5.\n\nLet me explain in French.",
+  "appels": null
+ },
+ {
+  "id": "rai4",
+  "cat": "raisonnement",
+  "ok": true,
+  "detail": "",
+  "duree_s": 7.2,
+  "jetons_sortie": 232,
+  "vitesse_gen": 35.3,
+  "vitesse_lecture": 84.4,
+  "brouillon_acceptes": 113,
+  "brouillon_proposes": 118,
+  "reponse": "## Calcul\n\n**Heure de départ :** 14 h 40\n**Durée du trajet :** 2 h 35\n\n**Étape 1 — Ajouter les heures :**\n14 h 40 + 2 h = 16 h 40\n\n**Étape 2 — Ajouter les minutes :**\n16 h 40 + 35 min = 16 h 75\n\n**Étape 3 — Convertir les minutes excédentaires :**\n75 min = 1 h 15 min, donc 16 h 75 = 17 h 15\n\nVérification : de 14 h 40 à 17 h 15, il s'écoule 2 h 35. ✓\n\nReponse : 17 h 15",
+  "raisonnement": "14:40 + 2:35 = 17:15.\n\n14h40 + 2h = 16h40, + 35 min = 17h15.",
+  "appels": null
+ },
+ {
+  "id": "rai5",
+  "cat": "raisonnement",
+  "ok": true,
+  "detail": "",
+  "duree_s": 2.6,
+  "jetons_sortie": 95,
+  "vitesse_gen": 46.3,
+  "vitesse_lecture": 81.9,
+  "brouillon_acceptes": 45,
+  "brouillon_proposes": 50,
+  "reponse": "Classement du plus grand au plus petit :\n\n1. Marie (plus grande que Paul)\n2. Paul (plus grand que Lea)\n3. Lea (plus grande que Hugo)\n4. Hugo (le plus petit)\n\nLe plus petit est donc Hugo, et le deuxième plus petit est Lea.\n\nReponse : Lea",
+  "raisonnement": "Order: Marie > Paul > Lea > Hugo (heights). So smallest is Hugo, second smallest is Lea.",
+  "appels": null
+ },
+ {
+  "id": "rai6",
+  "cat": "raisonnement",
+  "ok": true,
+  "detail": "",
+  "duree_s": 7.2,
+  "jetons_sortie": 275,
+  "vitesse_gen": 42.4,
+  "vitesse_lecture": 68.0,
+  "brouillon_acceptes": 128,
+  "brouillon_proposes": 146,
+  "reponse": "## Résolution pas à pas\n\n**Prix initial :** 80 $\n\n**Baisse de 25 % :**\nLa baisse représente 25 % de 80 $ :\n80 × 0,25 = 20 $\n\nNouveau prix : 80 − 20 = **60 $**\n\n**Augmentation de 25 % :**\nCette fois, les 25 % portent sur 60 $ (et non sur 80 $) :\n60 × 0,25 = 15 $\n\nPrix final : 60 + 15 = **75 $**\n\n**Vérification par facteur multiplicatif :**\n80 × 0,75 × 1,25 = 80 × 0,9375 = 75 $\n\nLe prix final est donc inférieur au prix initial : l'augmentation de 25 % s'applique sur une base plus petite que celle de la baisse, d'où une perte nette de 5 $ (soit 6,25 % du prix de départ).\n\nReponse : 75",
+  "raisonnement": "80 → -25% → 60 → +25% → 75.\n\nReponse : 75.",
+  "appels": null
+ },
+ {
+  "id": "ag1",
+  "cat": "agent",
+  "ok": true,
+  "detail": "meteo {\"ville\": \"Montreal\"}",
+  "duree_s": 2.2,
+  "jetons_sortie": 29,
+  "vitesse_gen": 48.2,
+  "vitesse_lecture": 298.2,
+  "brouillon_acceptes": 14,
+  "brouillon_proposes": 14,
+  "reponse": "",
+  "raisonnement": "",
+  "appels": [
+   {
+    "type": "function",
+    "function": {
+     "name": "meteo",
+     "arguments": "{\"ville\":\"Montreal\"}"
+    },
+    "id": "l96KN2QC34omVyBMSUrseB8QgtqmsxFn"
+   }
+  ]
+ },
+ {
+  "id": "ag2",
+  "cat": "agent",
+  "ok": true,
+  "detail": "lire_fichier {\"chemin\": \"D:\\\\Docs\\\\notes.txt\"}",
+  "duree_s": 1.4,
+  "jetons_sortie": 50,
+  "vitesse_gen": 47.3,
+  "vitesse_lecture": 89.9,
+  "brouillon_acceptes": 24,
+  "brouillon_proposes": 25,
+  "reponse": "",
+  "raisonnement": "The user wants to read the file at D:\\Docs\\notes.txt.",
+  "appels": [
+   {
+    "type": "function",
+    "function": {
+     "name": "lire_fichier",
+     "arguments": "{\"chemin\":\"D:\\\\Docs\\\\notes.txt\"}"
+    },
+    "id": "Bh9T6qpB0P3nDlawSc19FLoM9ii2NaCU"
+   }
+  ]
+ },
+ {
+  "id": "ag3",
+  "cat": "agent",
+  "ok": true,
+  "detail": "executer_powershell {\"commande\": \"Get-ChildItem -Path \\\"D:\\\\Videos\\\" -Recurse -File | Sort-Object Length -Descending | Select-Object -First ",
+  "duree_s": 2.7,
+  "jetons_sortie": 116,
+  "vitesse_gen": 47.8,
+  "vitesse_lecture": 81.6,
+  "brouillon_acceptes": 56,
+  "brouillon_proposes": 60,
+  "reponse": "",
+  "raisonnement": "The user is asking for a list of the 5 largest files inside D:\\Videos. Use PowerShell.",
+  "appels": [
+   {
+    "type": "function",
+    "function": {
+     "name": "executer_powershell",
+     "arguments": "{\"commande\":\"Get-ChildItem -Path \\\"D:\\\\Videos\\\" -Recurse -File | Sort-Object Length -Descending | Select-Object -First 5 Name, FullName, @{N=\\\"TailleMo\\\";E={[math]::Round($_.Length/1MB,2)}} | Format-Table -AutoSize\"}"
+    },
+    "id": "x1Fc2Rbu614MMPjNzDzBHszABGhNXGLz"
+   }
+  ]
+ },
+ {
+  "id": "ag4",
+  "cat": "agent",
+  "ok": true,
+  "detail": "calculer {\"expression\": \"1234 * 5678\"}",
+  "duree_s": 1.2,
+  "jetons_sortie": 40,
+  "vitesse_gen": 47.8,
+  "vitesse_lecture": 88.3,
+  "brouillon_acceptes": 20,
+  "brouillon_proposes": 20,
+  "reponse": "",
+  "raisonnement": "Simple calculation.",
+  "appels": [
+   {
+    "type": "function",
+    "function": {
+     "name": "calculer",
+     "arguments": "{\"expression\":\"1234 * 5678\"}"
+    },
+    "id": "oqj1Hyb7Vv94duyV1s0uoj3IptngUK6f"
+   }
+  ]
+ },
+ {
+  "id": "ag5",
+  "cat": "agent",
+  "ok": true,
+  "detail": "0 appel(s)",
+  "duree_s": 2.4,
+  "jetons_sortie": 98,
+  "vitesse_gen": 45.3,
+  "vitesse_lecture": 67.9,
+  "brouillon_acceptes": 42,
+  "brouillon_proposes": 56,
+  "reponse": "Bonjour ! Je vais très bien, merci — et j'espère que vous allez bien de votre côté ! 😊\n\nJe suis à votre disposition si vous avez besoin d'aide pour quoi que ce soit : consulter la météo, lire un fichier, exécuter une commande PowerShell, faire un calcul ou envoyer un courriel. Que puis-je faire pour vous aujourd'hui ?",
+  "raisonnement": "The user is greeting me in French. I should respond warmly in French. No tools needed.",
+  "appels": null
+ },
+ {
+  "id": "ag6",
+  "cat": "agent",
+  "ok": true,
+  "detail": "envoyer_courriel {\"destinataire\": \"paul@exemple.com\", \"sujet\": \"Report de la réunion de demain\", \"corps\": \"Bonjour Paul,\\n\\nJe t'informe ",
+  "duree_s": 3.0,
+  "jetons_sortie": 125,
+  "vitesse_gen": 49.2,
+  "vitesse_lecture": 81.0,
+  "brouillon_acceptes": 58,
+  "brouillon_proposes": 66,
+  "reponse": "",
+  "raisonnement": "The user wants to send an email. Simple tool call.",
+  "appels": [
+   {
+    "type": "function",
+    "function": {
+     "name": "envoyer_courriel",
+     "arguments": "{\"destinataire\":\"paul@exemple.com\",\"sujet\":\"Report de la réunion de demain\",\"corps\":\"Bonjour Paul,\\n\\nJe t'informe que la réunion prévue demain est reportée à jeudi à 10 h.\\n\\nMerci de prendre note de ce changement et de mettre à jour ton agenda.\\n\\nCordialement,\"}"
+    },
+    "id": "favLqpe8Od408c8hKxPyf5UYy0F06FHe"
+   }
+  ]
+ }
+]

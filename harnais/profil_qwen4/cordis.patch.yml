@@ -1,0 +1,95 @@
+# Profil « Qwen4 local » — cree le 21/12/2026. Separe du profil web (DeepSeek), qui n'est pas touche.
+# Modele : Qwen4-35B-A3B sur llama.cpp, http://127.0.0.1:8091 (raccourci Bureau « Qwen4 harnais », 48 000 jetons).
+# Preset allege : pwsh + lire/ecrire/modifier + glob/grep. Pas de memoire ni de competences.
+# Garde-fou : meme passerelle que le profil web (D:\tools\dsh_garde_fou.py).
+# Lancement : npx @deepseek-ai/dsh@0.2.2-rc.5 --profile qwen4 --port 3091
+
+# Garde-fou (copie exacte du profil web).
+- insert:
+    - id: garde-fous-dsh
+      name: '@deepseek-ai/dsh-hooks-codex'
+      config:
+        configPath: 'C:/Users/Phoenix/.dsh/hooks-gardefous.json'
+        defaultTimeoutMs: 20000
+
+# Route vers Qwen4 local (module officiel DeepSeek dsh-llm-pi-ai).
+# Authorization factice : pi-ai exige une cle, llama.cpp l'ignore. Aucune vraie cle.
+- insert:
+    - id: llm-pi-ai
+      name: '@deepseek-ai/dsh-llm-pi-ai'
+      config:
+        providers:
+          qwen4-local:
+            displayName: 'Qwen4 local'
+            api: openai-completions
+            baseURL: 'http://127.0.0.1:8091/v1'
+            headers:
+              Authorization: 'Bearer local'
+            retryPolicy:
+              mode: normal
+              maxRetries: 1
+            models:
+              - id: qwen4
+                name: 'Qwen4 35B (local)'
+                contextWindow: 48000
+                maxTokens: 8000
+                reasoningEfforts: false
+
+- id: agent-default-model
+  name: "@deepseek-ai/dsh-agent-default-model"
+  config:
+    provider: qwen4-local
+    model: qwen4
+
+# Accord demande avant chaque commande ; ecriture limitee au dossier de travail.
+- id: permission
+  name: "@deepseek-ai/dsh-permission-presets"
+  config:
+    presets:
+      read-only:
+        sandbox: read-only
+        approval: ask
+      workspace-write:
+        sandbox: workspace-write
+        approval: ask
+    defaultPreset: workspace-write
+
+- id: agent-preset-registry
+  name: "@deepseek-ai/dsh-agent-preset-registry"
+  config:
+    default: standard
+    selectedDefault: qwen4-leger
+
+- insert:
+    - id: preset-qwen4-leger
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: qwen4-leger
+        name: Qwen4 leger
+        description: Lire, chercher, modifier, creer des fichiers et lancer une
+          commande. Rien d'autre.
+        order: 0
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: |-
+                Tu es un agent de codage (modele {{model}}) sur le PC Windows de Nacer.
+                Reponds en francais, court. Utilise les outils pour lire, chercher, modifier,
+                creer des fichiers et lancer des commandes PowerShell. Travaille seulement dans
+                le dossier de travail. Verifie toujours le resultat (relis le fichier, lance le
+                script) avant de dire que c'est fait.
+          - id: tool-pwsh
+            name: '@deepseek-ai/dsh-tool-pwsh'
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+            config:
+              applyPatch: false
+          - id: tool-fs-search
+            name: '@deepseek-ai/dsh-tool-fs-search'
+            config:
+              sampleOverCapGlobResults: false
+- id: ui-settings-general
+  name: "@deepseek-ai/dsh-client-ui-settings-general"
+  config:
+    welcomeNoticeVersion: 2026-09-28.1
